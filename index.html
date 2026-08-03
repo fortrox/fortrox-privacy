@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>FORTROX — Privacy Policy / Politique de confidentialité</title>
+<style>
+  :root {
+    --bg: #eef2fa; --surface: #ffffff; --text: #182034; --muted: #566079;
+    --border: #d8dfef; --accent: #2f6fe0; --accent-soft: rgba(47,111,224,.1);
+    --gold: #b07d12;
+    --shadow: 0 1px 2px rgba(20,34,70,.05), 0 12px 32px rgba(20,34,70,.06);
+    --font: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #080d1a; --surface: #101a2e; --text: #e6edf9; --muted: #94a3bf;
+      --border: #223052; --accent: #6aa5ff; --accent-soft: rgba(106,165,255,.12);
+      --gold: #ffcf4a; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 18px 44px rgba(0,0,0,.5);
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px 80px; }
+
+  body.lang-en [lang="fr"] { display: none; }
+  body.lang-fr [lang="en"] { display: none; }
+
+  header.masthead {
+    position: relative; overflow: hidden; border-bottom: 1px solid var(--border);
+    background: radial-gradient(120% 140% at 50% -40%, var(--accent-soft), transparent 60%), var(--surface);
+    margin-bottom: 40px;
+  }
+  .masthead-inner { max-width: 760px; margin: 0 auto; padding: 40px 22px 34px; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+  .brand { font-weight: 800; letter-spacing: .14em; font-size: 15px; color: var(--gold); text-transform: uppercase; }
+  .brand span { color: var(--muted); font-weight: 600; letter-spacing: .04em; }
+  .langtoggle { display: inline-flex; background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 3px; gap: 2px; flex: none; }
+  .langtoggle button {
+    font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: .04em;
+    border: none; background: transparent; color: var(--muted); cursor: pointer;
+    padding: 5px 11px; border-radius: 7px;
+  }
+  .langtoggle button.active { background: var(--accent); color: #fff; }
+  .langtoggle button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  h1 { font-size: clamp(26px, 4.6vw, 38px); line-height: 1.12; margin: 4px 0 10px; letter-spacing: -.01em; }
+  .updated { font-family: var(--mono); font-size: 12.5px; color: var(--muted); letter-spacing: .02em; }
+  .lead { margin: 18px 0 0; color: var(--muted); font-size: 16.5px; max-width: 62ch; }
+
+  section { margin: 0 0 34px; }
+  h2 { display: flex; align-items: baseline; gap: 12px; font-size: 20px; letter-spacing: -.005em; margin: 0 0 12px; }
+  h2 .num { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 3px 8px; flex: none; }
+  p { margin: 0 0 12px; }
+  a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  a:hover { text-decoration: underline; }
+
+  ul { margin: 8px 0 14px; padding: 0; list-style: none; }
+  li { position: relative; padding: 4px 0 4px 22px; }
+  li::before { content: ""; position: absolute; left: 3px; top: 14px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; box-shadow: var(--shadow); }
+  .grid { display: grid; gap: 12px; }
+  @media (min-width: 560px) { .grid.two { grid-template-columns: 1fr 1fr; } }
+  .kv-label { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 3px; }
+
+  .contact { margin-top: 8px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 12px; padding: 18px 20px; }
+  .contact a { font-family: var(--mono); font-size: 15px; }
+
+  footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+  hr.rule { border: none; border-top: 1px solid var(--border); margin: 6px 0 34px; }
+</style>
+</head>
+<body class="lang-en">
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="topbar">
+      <div class="brand">FORTROX <span>&middot; Space Strategy</span></div>
+      <div class="langtoggle" role="group" aria-label="Language">
+        <button type="button" id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-fr" onclick="setLang('fr')">FR</button>
+      </div>
+    </div>
+    <h1 lang="en">Privacy Policy</h1>
+    <h1 lang="fr">Politique de confidentialité</h1>
+    <div class="updated" lang="en">Last updated: 3 August 2026</div>
+    <div class="updated" lang="fr">Dernière mise à jour : 3 août 2026</div>
+    <p class="lead" lang="en">This policy explains what data FORTROX collects, why, who it is shared with, and the rights you have over your information.</p>
+    <p class="lead" lang="fr">La présente politique explique quelles données FORTROX collecte, pourquoi, avec qui elles sont partagées, et les droits dont vous disposez sur vos informations.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2 lang="en"><span class="num">01</span>Who we are</h2>
+    <h2 lang="fr"><span class="num">01</span>Qui sommes-nous</h2>
+    <p lang="en">FORTROX is a multiplayer space strategy game, available as a mobile app. The data controller for the data described here is <b>FORTROX</b>. For any question about your personal data, contact us at the address in section&nbsp;10.</p>
+    <p lang="fr">FORTROX est un jeu de stratégie spatiale multijoueur, disponible sur application mobile. Le responsable du traitement des données décrites ici est <b>FORTROX</b>. Pour toute question relative à vos données personnelles, contactez-nous à l'adresse indiquée à la section&nbsp;10.</p>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">02</span>Data we collect</h2>
+    <h2 lang="fr"><span class="num">02</span>Données que nous collectons</h2>
+    <p lang="en">We only collect the data necessary to run the game:</p>
+    <p lang="fr">Nous collectons uniquement les données nécessaires au fonctionnement du jeu :</p>
+    <div class="grid two">
+      <div class="card">
+        <div class="kv-label" lang="en">Account</div>
+        <div class="kv-label" lang="fr">Compte</div>
+        <ul lang="en">
+          <li>Email address (account creation and login)</li>
+          <li>Password (stored hashed by our authentication provider — we never see it in plain text)</li>
+          <li>Chosen username (shown to other players)</li>
+        </ul>
+        <ul lang="fr">
+          <li>Adresse e-mail (création et connexion au compte)</li>
+          <li>Mot de passe (stocké haché par notre prestataire d'authentification — jamais accessible en clair)</li>
+          <li>Pseudonyme choisi (affiché aux autres joueurs)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kv-label" lang="en">Game</div>
+        <div class="kv-label" lang="fr">Jeu</div>
+        <ul lang="en">
+          <li>Progress: planets, resources, fleets, research, alliances</li>
+          <li>In-game messages (alliances, reports)</li>
+          <li>Purchase token from Google Play during an in-app purchase (to validate it)</li>
+        </ul>
+        <ul lang="fr">
+          <li>Progression : planètes, ressources, flottes, recherches, alliances</li>
+          <li>Messages envoyés en jeu (alliances, rapports)</li>
+          <li>Jeton d'achat fourni par Google Play lors d'un achat intégré (pour le valider)</li>
+        </ul>
+      </div>
+    </div>
+    <p lang="en">We do <b>not</b> collect your precise location, contacts, or advertising identifiers. FORTROX contains <b>no ads</b>.</p>
+    <p lang="fr">Nous ne collectons <b>pas</b> votre localisation précise, vos contacts, ni d'identifiants publicitaires. FORTROX ne contient <b>aucune publicité</b>.</p>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">03</span>Why we use it</h2>
+    <h2 lang="fr"><span class="num">03</span>Pourquoi nous les utilisons</h2>
+    <ul lang="en">
+      <li><b>Create and manage your account</b> and save your progress in the cloud.</li>
+      <li><b>Run multiplayer</b>: shared galaxy, alliances, battles, player-to-player messaging.</li>
+      <li><b>Process in-app purchases</b> and deliver their content.</li>
+      <li><b>Protect the game</b>: account security and prevention of cheating and abuse.</li>
+    </ul>
+    <ul lang="fr">
+      <li><b>Créer et gérer votre compte</b> et sauvegarder votre progression dans le cloud.</li>
+      <li><b>Faire fonctionner le multijoueur</b> : galaxie partagée, alliances, combats, messagerie entre joueurs.</li>
+      <li><b>Traiter les achats intégrés</b> et vous livrer leur contenu.</li>
+      <li><b>Protéger le jeu</b> : sécurité des comptes et prévention de la triche et des abus.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">04</span>Legal basis (GDPR)</h2>
+    <h2 lang="fr"><span class="num">04</span>Base légale (RGPD)</h2>
+    <p lang="en">We process your data on the following bases: <b>performance of the contract</b> (providing the game and your account), our <b>legitimate interest</b> (security and fraud prevention), and, where applicable, your <b>consent</b>.</p>
+    <p lang="fr">Nous traitons vos données sur les bases suivantes : l'<b>exécution du contrat</b> (vous fournir le jeu et votre compte), notre <b>intérêt légitime</b> (sécurité et prévention de la fraude) et, le cas échéant, votre <b>consentement</b>.</p>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">05</span>Who we share it with</h2>
+    <h2 lang="fr"><span class="num">05</span>Avec qui elles sont partagées</h2>
+    <p lang="en">We never sell your data and never share it for advertising. We use only providers strictly necessary to the service:</p>
+    <p lang="fr">Nous ne vendons jamais vos données et ne les partageons pas à des fins publicitaires. Nous faisons appel à des prestataires strictement nécessaires au service :</p>
+    <ul lang="en">
+      <li><b>Supabase</b> — database and authentication hosting (secure storage of your account and game data).</li>
+      <li><b>Google Play Billing</b> — processes in-app purchase payments. Google handles the payment; we only receive a token to verify the purchase, never your payment details.</li>
+    </ul>
+    <ul lang="fr">
+      <li><b>Supabase</b> — hébergement de la base de données et de l'authentification (stockage sécurisé de votre compte et de vos données de jeu).</li>
+      <li><b>Google Play Billing</b> — traite les paiements des achats intégrés. Google gère le paiement ; nous ne recevons qu'un jeton permettant de vérifier l'achat, jamais vos coordonnées bancaires.</li>
+    </ul>
+    <p lang="en">Your data may be processed on servers located outside your country of residence, with appropriate safeguards.</p>
+    <p lang="fr">Vos données peuvent être traitées sur des serveurs situés hors de votre pays de résidence, avec des garanties de protection appropriées.</p>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">06</span>Data retention</h2>
+    <h2 lang="fr"><span class="num">06</span>Durée de conservation</h2>
+    <p lang="en">Your data is kept as long as your account is active. If you delete your account or ask us to, it is erased within a reasonable time, unless a legal retention obligation applies (e.g., purchase history required for accounting).</p>
+    <p lang="fr">Vos données sont conservées tant que votre compte est actif. Si vous supprimez votre compte ou nous en faites la demande, elles sont effacées dans un délai raisonnable, sauf obligation légale de conservation (par exemple, historique d'achat requis à des fins comptables).</p>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">07</span>Security</h2>
+    <h2 lang="fr"><span class="num">07</span>Sécurité</h2>
+    <p lang="en">Exchanges between the app and our servers are <b>encrypted in transit</b> (HTTPS). Passwords are hashed by our authentication provider. Despite our efforts, no transmission over the Internet is completely infallible; we encourage you to choose a strong, unique password.</p>
+    <p lang="fr">Les échanges entre l'application et nos serveurs sont <b>chiffrés en transit</b> (HTTPS). Les mots de passe sont hachés par notre prestataire d'authentification. Malgré nos efforts, aucune transmission sur Internet n'est totalement infaillible ; nous vous invitons à choisir un mot de passe solide et unique.</p>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">08</span>Your rights</h2>
+    <h2 lang="fr"><span class="num">08</span>Vos droits</h2>
+    <p lang="en">Under the GDPR and applicable laws, you have the following rights over your data:</p>
+    <p lang="fr">Conformément au RGPD et aux lois applicables, vous disposez des droits suivants sur vos données :</p>
+    <ul lang="en">
+      <li><b>Access</b> — obtain a copy of the data we hold about you.</li>
+      <li><b>Rectification</b> — correct inaccurate information.</li>
+      <li><b>Deletion</b> — request erasure of your account and data.</li>
+      <li><b>Portability</b> and <b>objection</b> to processing, under the conditions set by law.</li>
+    </ul>
+    <ul lang="fr">
+      <li><b>Accès</b> — obtenir une copie des données que nous détenons sur vous.</li>
+      <li><b>Rectification</b> — corriger des informations inexactes.</li>
+      <li><b>Suppression</b> — demander l'effacement de votre compte et de vos données.</li>
+      <li><b>Portabilité</b> et <b>opposition</b> au traitement, dans les conditions prévues par la loi.</li>
+    </ul>
+    <p lang="en">To exercise these rights, write to the address in section&nbsp;10. You may also lodge a complaint with your data protection authority (in France, the CNIL).</p>
+    <p lang="fr">Pour exercer ces droits, écrivez-nous à l'adresse de la section&nbsp;10. Vous pouvez également introduire une réclamation auprès de votre autorité de protection des données (en France, la CNIL).</p>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">09</span>Children</h2>
+    <h2 lang="fr"><span class="num">09</span>Enfants</h2>
+    <p lang="en">FORTROX is not intended for children under 13 and we do not knowingly collect their data. If you believe a child has provided us with information, contact us and we will delete it.</p>
+    <p lang="fr">FORTROX n'est pas destiné aux enfants de moins de 13&nbsp;ans et nous ne collectons pas sciemment leurs données. Si vous pensez qu'un enfant nous a fourni des informations, contactez-nous et nous les supprimerons.</p>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">10</span>Contact us</h2>
+    <h2 lang="fr"><span class="num">10</span>Nous contacter</h2>
+    <p lang="en">For any question about this policy or to exercise your rights:</p>
+    <p lang="fr">Pour toute question sur cette politique ou pour exercer vos droits :</p>
+    <div class="contact">
+      <div class="kv-label" lang="en">Contact address</div>
+      <div class="kv-label" lang="fr">Adresse de contact</div>
+      <a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2 lang="en"><span class="num">11</span>Changes</h2>
+    <h2 lang="fr"><span class="num">11</span>Modifications</h2>
+    <p lang="en">We may update this policy to reflect changes to the game or to regulations. The last-updated date appears at the top of this page; for significant changes, we will notify you in the game.</p>
+    <p lang="fr">Nous pouvons mettre à jour cette politique pour refléter des évolutions du jeu ou de la réglementation. La date de dernière mise à jour figure en haut de cette page ; en cas de changement important, nous vous en informerons dans le jeu.</p>
+  </section>
+
+  <footer>
+    <span lang="en">FORTROX — Privacy Policy &middot; Last updated 3 August 2026 &middot; Contact: contact.tenebris@gmail.com</span>
+    <span lang="fr">FORTROX — Politique de confidentialité &middot; Dernière mise à jour le 3 août 2026 &middot; Contact : contact.tenebris@gmail.com</span>
+  </footer>
+
+</main>
+
+<script>
+  function setLang(l) {
+    document.body.className = 'lang-' + l;
+    document.documentElement.lang = l;
+    document.getElementById('btn-en').classList.toggle('active', l === 'en');
+    document.getElementById('btn-fr').classList.toggle('active', l === 'fr');
+  }
+  setLang((navigator.language || 'en').slice(0, 2) === 'fr' ? 'fr' : 'en');
+</script>
+</body>
+</html>
