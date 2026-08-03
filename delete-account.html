@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>FORTROX — Account Deletion / Suppression de compte</title>
+<style>
+  :root {
+    --bg: #eef2fa; --surface: #ffffff; --text: #182034; --muted: #566079;
+    --border: #d8dfef; --accent: #2f6fe0; --accent-soft: rgba(47,111,224,.1);
+    --gold: #b07d12;
+    --shadow: 0 1px 2px rgba(20,34,70,.05), 0 12px 32px rgba(20,34,70,.06);
+    --font: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #080d1a; --surface: #101a2e; --text: #e6edf9; --muted: #94a3bf;
+      --border: #223052; --accent: #6aa5ff; --accent-soft: rgba(106,165,255,.12);
+      --gold: #ffcf4a; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 18px 44px rgba(0,0,0,.5);
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px 80px; }
+
+  body.lang-en [lang="fr"] { display: none; }
+  body.lang-fr [lang="en"] { display: none; }
+
+  header.masthead {
+    position: relative; overflow: hidden; border-bottom: 1px solid var(--border);
+    background: radial-gradient(120% 140% at 50% -40%, var(--accent-soft), transparent 60%), var(--surface);
+    margin-bottom: 40px;
+  }
+  .masthead-inner { max-width: 760px; margin: 0 auto; padding: 40px 22px 34px; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+  .brand { font-weight: 800; letter-spacing: .14em; font-size: 15px; color: var(--gold); text-transform: uppercase; }
+  .brand span { color: var(--muted); font-weight: 600; letter-spacing: .04em; }
+  .langtoggle { display: inline-flex; background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 3px; gap: 2px; flex: none; }
+  .langtoggle button {
+    font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: .04em;
+    border: none; background: transparent; color: var(--muted); cursor: pointer;
+    padding: 5px 11px; border-radius: 7px;
+  }
+  .langtoggle button.active { background: var(--accent); color: #fff; }
+  .langtoggle button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  h1 { font-size: clamp(26px, 4.6vw, 38px); line-height: 1.12; margin: 4px 0 10px; letter-spacing: -.01em; }
+  .updated { font-family: var(--mono); font-size: 12.5px; color: var(--muted); letter-spacing: .02em; }
+  .lead { margin: 18px 0 0; color: var(--muted); font-size: 16.5px; max-width: 62ch; }
+
+  section { margin: 0 0 34px; }
+  h2 { display: flex; align-items: baseline; gap: 12px; font-size: 20px; letter-spacing: -.005em; margin: 0 0 12px; }
+  h2 .num { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 3px 8px; flex: none; }
+  p { margin: 0 0 12px; }
+  a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  a:hover { text-decoration: underline; }
+
+  ul { margin: 8px 0 14px; padding: 0; list-style: none; }
+  li { position: relative; padding: 4px 0 4px 22px; }
+  li::before { content: ""; position: absolute; left: 3px; top: 14px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+
+  ol.steps { counter-reset: step; margin: 8px 0 14px; padding: 0; list-style: none; }
+  ol.steps li { counter-increment: step; padding: 8px 0 8px 42px; }
+  ol.steps li::before {
+    content: counter(step); top: 8px; left: 0; width: 26px; height: 26px; border-radius: 8px;
+    background: var(--accent-soft); color: var(--accent); font-family: var(--mono); font-weight: 700;
+    font-size: 13px; display: flex; align-items: center; justify-content: center;
+  }
+
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; box-shadow: var(--shadow); }
+  .grid { display: grid; gap: 12px; }
+  @media (min-width: 560px) { .grid.two { grid-template-columns: 1fr 1fr; } }
+  .kv-label { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 3px; }
+
+  .contact { margin-top: 8px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 12px; padding: 18px 20px; }
+  .contact a { font-family: var(--mono); font-size: 15px; }
+
+  footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+  hr.rule { border: none; border-top: 1px solid var(--border); margin: 6px 0 34px; }
+</style>
+</head>
+<body class="lang-en">
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="topbar">
+      <div class="brand">FORTROX <span>&middot; Space Strategy</span></div>
+      <div class="langtoggle" role="group" aria-label="Language">
+        <button type="button" id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-fr" onclick="setLang('fr')">FR</button>
+      </div>
+    </div>
+    <h1 lang="en">Delete your account &amp; data</h1>
+    <h1 lang="fr">Supprimer votre compte et vos données</h1>
+    <div class="updated" lang="en">Last updated: 3 August 2026</div>
+    <div class="updated" lang="fr">Dernière mise à jour : 3 août 2026</div>
+    <p class="lead" lang="en">This page explains how to request deletion of your <b>FORTROX</b> account and the data associated with it, what is erased, and what may be kept.</p>
+    <p class="lead" lang="fr">Cette page explique comment demander la suppression de votre compte <b>FORTROX</b> et des données qui y sont associées, ce qui est effacé et ce qui peut être conservé.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2 lang="en"><span class="num">01</span>How to delete your account</h2>
+    <h2 lang="fr"><span class="num">01</span>Comment supprimer votre compte</h2>
+    <p lang="en"><b>Directly in the app (instant).</b> You can delete your account yourself, at any time:</p>
+    <p lang="fr"><b>Directement dans l'application (immédiat).</b> Vous pouvez supprimer votre compte vous-même, à tout moment :</p>
+    <ol class="steps" lang="en">
+      <li>Open FORTROX and go to <b>Settings</b>.</li>
+      <li>Under <b>&laquo;&nbsp;Danger zone&nbsp;&raquo;</b>, tap <b>&laquo;&nbsp;Delete my account&nbsp;&raquo;</b>.</li>
+      <li>Type <code>supprimer</code> to confirm. Your account and data are erased immediately.</li>
+    </ol>
+    <ol class="steps" lang="fr">
+      <li>Ouvrez FORTROX et allez dans les <b>Réglages</b>.</li>
+      <li>Dans la <b>&laquo;&nbsp;Zone dangereuse&nbsp;&raquo;</b>, appuyez sur <b>&laquo;&nbsp;Supprimer mon compte&nbsp;&raquo;</b>.</li>
+      <li>Écrivez <code>supprimer</code> pour confirmer. Votre compte et vos données sont effacés immédiatement.</li>
+    </ol>
+    <p lang="en"><b>By email (alternative).</b> If you can no longer access the app, email <a href="mailto:contact.tenebris@gmail.com?subject=Delete%20my%20account">contact.tenebris@gmail.com</a> from the address linked to your account, with the subject <b>&laquo;&nbsp;Delete my account&nbsp;&raquo;</b> and your in-game username. We process the request within <b>30 days</b>.</p>
+    <p lang="fr"><b>Par e-mail (alternative).</b> Si vous n'avez plus accès à l'application, écrivez à <a href="mailto:contact.tenebris@gmail.com?subject=Supprimer%20mon%20compte">contact.tenebris@gmail.com</a> depuis l'adresse liée à votre compte, avec pour objet <b>&laquo;&nbsp;Supprimer mon compte&nbsp;&raquo;</b> et votre pseudonyme en jeu. Nous traitons la demande sous <b>30 jours</b>.</p>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">02</span>What is deleted</h2>
+    <h2 lang="fr"><span class="num">02</span>Ce qui est supprimé</h2>
+    <p lang="en">When we process your request, the following are <b>permanently erased</b>:</p>
+    <p lang="fr">Lorsque nous traitons votre demande, les éléments suivants sont <b>définitivement effacés</b> :</p>
+    <div class="grid two">
+      <div class="card">
+        <div class="kv-label" lang="en">Account</div>
+        <div class="kv-label" lang="fr">Compte</div>
+        <ul lang="en">
+          <li>Email address and login credentials</li>
+          <li>Username</li>
+        </ul>
+        <ul lang="fr">
+          <li>Adresse e-mail et identifiants de connexion</li>
+          <li>Pseudonyme</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kv-label" lang="en">Game data</div>
+        <div class="kv-label" lang="fr">Données de jeu</div>
+        <ul lang="en">
+          <li>Planets, resources, fleets, research</li>
+          <li>Alliance membership</li>
+          <li>Messages you sent, blocks and reports</li>
+        </ul>
+        <ul lang="fr">
+          <li>Planètes, ressources, flottes, recherches</li>
+          <li>Appartenance à une alliance</li>
+          <li>Messages envoyés, blocages et signalements</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">03</span>What may be kept</h2>
+    <h2 lang="fr"><span class="num">03</span>Ce qui peut être conservé</h2>
+    <p lang="en">We may retain a minimal record of <b>in-app purchases</b> (transaction reference and amount) when a legal or accounting obligation requires it — typically for the period set by tax law. This record is kept separate from the game and is not used to identify you afterwards.</p>
+    <p lang="fr">Nous pouvons conserver un enregistrement minimal des <b>achats intégrés</b> (référence de transaction et montant) lorsqu'une obligation légale ou comptable l'exige — généralement pour la durée fixée par la loi fiscale. Cet enregistrement est conservé séparément du jeu et n'est plus utilisé pour vous identifier ensuite.</p>
+  </section>
+
+  <section>
+    <h2 lang="en"><span class="num">04</span>Contact</h2>
+    <h2 lang="fr"><span class="num">04</span>Contact</h2>
+    <p lang="en">Any question about deleting your account or data:</p>
+    <p lang="fr">Toute question sur la suppression de votre compte ou de vos données :</p>
+    <div class="contact">
+      <div class="kv-label" lang="en">Contact address</div>
+      <div class="kv-label" lang="fr">Adresse de contact</div>
+      <a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a>
+    </div>
+    <p lang="en" style="margin-top:14px">See also our <a href="index.html">Privacy Policy</a>.</p>
+    <p lang="fr" style="margin-top:14px">Voir aussi notre <a href="index.html">politique de confidentialité</a>.</p>
+  </section>
+
+  <footer>
+    <span lang="en">FORTROX — Account &amp; Data Deletion &middot; Last updated 3 August 2026 &middot; Contact: contact.tenebris@gmail.com</span>
+    <span lang="fr">FORTROX — Suppression de compte et de données &middot; Dernière mise à jour le 3 août 2026 &middot; Contact : contact.tenebris@gmail.com</span>
+  </footer>
+
+</main>
+
+<script>
+  function setLang(l) {
+    document.body.className = 'lang-' + l;
+    document.documentElement.lang = l;
+    document.getElementById('btn-en').classList.toggle('active', l === 'en');
+    document.getElementById('btn-fr').classList.toggle('active', l === 'fr');
+  }
+  setLang((navigator.language || 'en').slice(0, 2) === 'fr' ? 'fr' : 'en');
+</script>
+</body>
+</html>
