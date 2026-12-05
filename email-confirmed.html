@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>FORTROX — Email confirmed / E-mail confirmé</title>
+<link rel="stylesheet" href="auth-commun.css">
+</head>
+<body>
+<main class="card">
+  <div class="top">
+    <div class="brand">FORTROX</div>
+    <div class="langtoggle" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="fr">FR</button>
+    </div>
+  </div>
+  <div id="zone" aria-live="polite"></div>
+  <div class="pied"><a id="lien-conf" href="index.html"></a></div>
+</main>
+<script src="auth-commun.js"></script>
+<script>
+// Page « e-mail confirmé » : reçoit le lien de l'e-mail de confirmation d'inscription (emailRedirectTo du jeu). Rien à saisir.
+(function () {
+  'use strict';
+  var A = window.FRX_AUTH, PAGE = 'email-confirmed.html';
+  var T = {
+    fr: { titre: 'Confirmation…', charge: 'Vérification du lien…',
+          okTitre: 'E-mail confirmé', ok: 'Bienvenue, Commandant ! Ton adresse est confirmée. Retourne dans FORTROX et connecte-toi. Tu peux fermer cette page.',
+          lienTitre: 'Lien expiré', lien: 'Ce lien n\'est plus valable (déjà utilisé, ou trop ancien). Si tu as déjà confirmé ton adresse, connecte-toi simplement dans le jeu. Sinon, inscris-toi de nouveau pour recevoir un nouveau lien.',
+          aucunTitre: 'Lien manquant', aucun: 'Ouvre cette page avec le lien reçu par e-mail après ton inscription.',
+          conf: 'Politique de confidentialité' },
+    en: { titre: 'Confirming…', charge: 'Checking the link…',
+          okTitre: 'Email confirmed', ok: 'Welcome, Commander! Your address is confirmed. Go back to FORTROX and sign in. You can close this page.',
+          lienTitre: 'Link expired', lien: 'This link is no longer valid (already used, or too old). If you have already confirmed your address, just sign in in the game. Otherwise, sign up again to get a new link.',
+          aucunTitre: 'Missing link', aucun: 'Open this page with the link you received by email after signing up.',
+          conf: 'Privacy policy' },
+  };
+  var p = A.lireLien(location.search, location.hash);
+  var autre = A.aiguillage(p, PAGE);
+  if (autre) { location.replace(autre + location.search + location.hash); return; }   // lien « mot de passe oublié » arrivé ici : il part sur sa page
+  A.nettoyerAdresse(location, history, p);
+  var appel = A.fabriqueAppel(window.fetch.bind(window));
+  var lang = A.langue(p, navigator.language), etat = 'charge';
+  var zone = document.getElementById('zone');
+
+  function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+  function dessiner() {
+    var t = T[lang];
+    document.documentElement.lang = lang;
+    document.querySelectorAll('.langtoggle button').forEach(function (b) { b.classList.toggle('active', b.dataset.lang === lang); });
+    document.getElementById('lien-conf').textContent = t.conf;
+    document.getElementById('lien-conf').href = 'index.html?lang=' + lang;
+    var fin = { charge: ['', t.titre, t.charge], ok: ['✅', t.okTitre, t.ok], lien: ['⏳', t.lienTitre, t.lien], aucun: ['✉️', t.aucunTitre, t.aucun] }[etat];
+    zone.textContent = '';
+    if (fin[0]) zone.appendChild(el('div', 'icone', fin[0]));
+    zone.appendChild(el('h1', null, fin[1])); zone.appendChild(el('p', null, fin[2]));
+  }
+  document.querySelectorAll('.langtoggle button').forEach(function (b) {
+    b.addEventListener('click', function () { lang = b.dataset.lang; dessiner(); });
+  });
+  dessiner();
+  A.sessionDuLien(p, appel).then(function (s) {
+    if (!s) etat = 'aucun';
+    else if (s.erreur) etat = 'lien';
+    else { etat = 'ok'; A.fermerSession(s.jeton, appel); }   // l'adresse est confirmée dès l'ouverture du lien ; la session du navigateur ne sert à rien : refermée
+    dessiner();
+  });
+})();
+</script>
+</body>
+</html>
