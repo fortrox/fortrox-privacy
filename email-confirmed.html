@@ -15,6 +15,9 @@
     <div class="langtoggle" role="group" aria-label="Language">
       <button type="button" data-lang="en">EN</button>
       <button type="button" data-lang="fr">FR</button>
+      <button type="button" data-lang="de">DE</button>
+      <button type="button" data-lang="es">ES</button>
+      <button type="button" data-lang="it">IT</button>
     </div>
   </div>
   <div id="zone" aria-live="polite"></div>
@@ -37,6 +40,21 @@
           lienTitre: 'Link expired', lien: 'This link is no longer valid (already used, or too old). If you have already confirmed your address, just sign in in the game. Otherwise, sign up again to get a new link.',
           aucunTitre: 'Missing link', aucun: 'Open this page with the link you received by email after signing up.',
           conf: 'Privacy policy' },
+    de: { titre: 'Bestätigung…', charge: 'Link wird geprüft…',
+          okTitre: 'E-Mail bestätigt', ok: 'Willkommen, Kommandant! Deine Adresse ist bestätigt. Kehre zu FORTROX zurück und melde dich an. Du kannst diese Seite schließen.',
+          lienTitre: 'Link abgelaufen', lien: 'Dieser Link ist nicht mehr gültig (bereits verwendet oder zu alt). Wenn du deine Adresse bereits bestätigt hast, melde dich einfach im Spiel an. Andernfalls registriere dich erneut, um einen neuen Link zu erhalten.',
+          aucunTitre: 'Link fehlt', aucun: 'Öffne diese Seite über den Link aus der E-Mail nach deiner Registrierung.',
+          conf: 'Datenschutzerklärung' },
+    es: { titre: 'Confirmando…', charge: 'Comprobando el enlace…',
+          okTitre: 'Correo confirmado', ok: '¡Bienvenido, Comandante! Tu dirección está confirmada. Vuelve a FORTROX e inicia sesión. Puedes cerrar esta página.',
+          lienTitre: 'Enlace caducado', lien: 'Este enlace ya no es válido (ya se usó o es demasiado antiguo). Si ya has confirmado tu dirección, simplemente inicia sesión en el juego. Si no, regístrate de nuevo para recibir un enlace nuevo.',
+          aucunTitre: 'Falta el enlace', aucun: 'Abre esta página con el enlace que recibiste por correo tras registrarte.',
+          conf: 'Política de privacidad' },
+    it: { titre: 'Conferma in corso…', charge: 'Verifica del link…',
+          okTitre: 'E-mail confermata', ok: 'Benvenuto, Comandante! Il tuo indirizzo è confermato. Torna su FORTROX e accedi. Puoi chiudere questa pagina.',
+          lienTitre: 'Link scaduto', lien: 'Questo link non è più valido (già usato o troppo vecchio). Se hai già confermato il tuo indirizzo, accedi semplicemente al gioco. Altrimenti registrati di nuovo per ricevere un nuovo link.',
+          aucunTitre: 'Link mancante', aucun: 'Apri questa pagina dal link ricevuto via e-mail dopo la registrazione.',
+          conf: 'Informativa sulla privacy' },
   };
   var p = A.lireLien(location.search, location.hash);
   var autre = A.aiguillage(p, PAGE);

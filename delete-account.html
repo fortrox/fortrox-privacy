@@ -25,8 +25,11 @@
   body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.65; -webkit-font-smoothing: antialiased; }
   .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px 80px; }
 
-  body.lang-en [lang="fr"] { display: none; }
-  body.lang-fr [lang="en"] { display: none; }
+  body.lang-en [lang="fr"], body.lang-en [lang="de"], body.lang-en [lang="es"], body.lang-en [lang="it"] { display: none; }
+  body.lang-fr [lang="en"], body.lang-fr [lang="de"], body.lang-fr [lang="es"], body.lang-fr [lang="it"] { display: none; }
+  body.lang-de [lang="en"], body.lang-de [lang="fr"], body.lang-de [lang="es"], body.lang-de [lang="it"] { display: none; }
+  body.lang-es [lang="en"], body.lang-es [lang="fr"], body.lang-es [lang="de"], body.lang-es [lang="it"] { display: none; }
+  body.lang-it [lang="en"], body.lang-it [lang="fr"], body.lang-it [lang="de"], body.lang-it [lang="es"] { display: none; }
 
   header.masthead {
     position: relative; overflow: hidden; border-bottom: 1px solid var(--border);
@@ -90,14 +93,26 @@
       <div class="langtoggle" role="group" aria-label="Language">
         <button type="button" id="btn-en" class="active" onclick="setLang('en')">EN</button>
         <button type="button" id="btn-fr" onclick="setLang('fr')">FR</button>
+        <button type="button" id="btn-de" onclick="setLang('de')">DE</button>
+        <button type="button" id="btn-es" onclick="setLang('es')">ES</button>
+        <button type="button" id="btn-it" onclick="setLang('it')">IT</button>
       </div>
     </div>
     <h1 lang="en">Delete your account &amp; data</h1>
     <h1 lang="fr">Supprimer votre compte et vos données</h1>
+    <h1 lang="de">Ihr Konto und Ihre Daten löschen</h1>
+    <h1 lang="es">Eliminar tu cuenta y tus datos</h1>
+    <h1 lang="it">Elimina il tuo account e i tuoi dati</h1>
     <div class="updated" lang="en">Last updated: 4 December 2026</div>
     <div class="updated" lang="fr">Dernière mise à jour : 4 décembre 2026</div>
+    <div class="updated" lang="de">Zuletzt aktualisiert: 4. Dezember 2026</div>
+    <div class="updated" lang="es">Última actualización: 4 de diciembre de 2026</div>
+    <div class="updated" lang="it">Ultimo aggiornamento: 4 dicembre 2026</div>
     <p class="lead" lang="en">This page explains how to request deletion of your <b>FORTROX</b> account and the data associated with it, what is erased, and what may be kept.</p>
     <p class="lead" lang="fr">Cette page explique comment demander la suppression de votre compte <b>FORTROX</b> et des données qui y sont associées, ce qui est effacé et ce qui peut être conservé.</p>
+    <p class="lead" lang="de">Diese Seite erklärt, wie Sie die Löschung Ihres <b>FORTROX</b>-Kontos und der damit verbundenen Daten beantragen, was gelöscht wird und was aufbewahrt werden kann.</p>
+    <p class="lead" lang="es">Esta página explica cómo solicitar la eliminación de tu cuenta de <b>FORTROX</b> y de los datos asociados a ella, qué se borra y qué puede conservarse.</p>
+    <p class="lead" lang="it">Questa pagina spiega come richiedere l'eliminazione del tuo account <b>FORTROX</b> e dei dati ad esso associati, che cosa viene cancellato e che cosa può essere conservato.</p>
   </div>
 </header>
 
@@ -106,8 +121,14 @@
   <section>
     <h2 lang="en"><span class="num">01</span>How to delete your account</h2>
     <h2 lang="fr"><span class="num">01</span>Comment supprimer votre compte</h2>
+    <h2 lang="de"><span class="num">01</span>So löschen Sie Ihr Konto</h2>
+    <h2 lang="es"><span class="num">01</span>Cómo eliminar tu cuenta</h2>
+    <h2 lang="it"><span class="num">01</span>Come eliminare il tuo account</h2>
     <p lang="en"><b>Directly in the app (instant).</b> You can delete your account yourself, at any time:</p>
     <p lang="fr"><b>Directement dans l'application (immédiat).</b> Vous pouvez supprimer votre compte vous-même, à tout moment :</p>
+    <p lang="de"><b>Direkt in der App (sofort).</b> Sie können Ihr Konto jederzeit selbst löschen:</p>
+    <p lang="es"><b>Directamente en la aplicación (inmediato).</b> Puedes eliminar tu cuenta tú mismo, en cualquier momento:</p>
+    <p lang="it"><b>Direttamente nell'app (immediato).</b> Puoi eliminare tu stesso il tuo account, in qualsiasi momento:</p>
     <ol class="steps" lang="en">
       <li>Open FORTROX and go to <b>Settings</b>.</li>
       <li>Under <b>&laquo;&nbsp;Danger zone&nbsp;&raquo;</b>, tap <b>&laquo;&nbsp;Delete my account&nbsp;&raquo;</b>.</li>
@@ -118,19 +139,46 @@
       <li>Dans la <b>&laquo;&nbsp;Zone dangereuse&nbsp;&raquo;</b>, appuyez sur <b>&laquo;&nbsp;Supprimer mon compte&nbsp;&raquo;</b>.</li>
       <li>Écrivez <code>supprimer</code> pour confirmer. Votre compte et vos données sont effacés immédiatement.</li>
     </ol>
+    <ol class="steps" lang="de">
+      <li>Öffnen Sie FORTROX und gehen Sie zu den <b>Einstellungen</b>.</li>
+      <li>Tippen Sie in der <b>&bdquo;Gefahrenzone&ldquo;</b> auf <b>&bdquo;Mein Konto löschen&ldquo;</b>.</li>
+      <li>Geben Sie zur Bestätigung <code>löschen</code> ein. Ihr Konto und Ihre Daten werden sofort gelöscht.</li>
+    </ol>
+    <ol class="steps" lang="es">
+      <li>Abre FORTROX y ve a <b>Ajustes</b>.</li>
+      <li>En la <b>&laquo;&nbsp;Zona peligrosa&nbsp;&raquo;</b>, pulsa <b>&laquo;&nbsp;Eliminar mi cuenta&nbsp;&raquo;</b>.</li>
+      <li>Escribe <code>eliminar</code> para confirmar. Tu cuenta y tus datos se borran de inmediato.</li>
+    </ol>
+    <ol class="steps" lang="it">
+      <li>Apri FORTROX e vai in <b>Impostazioni</b>.</li>
+      <li>Nella <b>&laquo;&nbsp;Zona pericolosa&nbsp;&raquo;</b>, premi <b>&laquo;&nbsp;Elimina il mio account&nbsp;&raquo;</b>.</li>
+      <li>Scrivi <code>elimina</code> per confermare. Il tuo account e i tuoi dati vengono cancellati immediatamente.</li>
+    </ol>
     <p lang="en"><b>By email (alternative).</b> If you can no longer access the app, email <a href="mailto:contact@fortrox.be?subject=Delete%20my%20account">contact@fortrox.be</a> from the address linked to your account, with the subject <b>&laquo;&nbsp;Delete my account&nbsp;&raquo;</b> and your in-game username. We process the request within <b>30 days</b>.</p>
     <p lang="fr"><b>Par e-mail (alternative).</b> Si vous n'avez plus accès à l'application, écrivez à <a href="mailto:contact@fortrox.be?subject=Supprimer%20mon%20compte">contact@fortrox.be</a> depuis l'adresse liée à votre compte, avec pour objet <b>&laquo;&nbsp;Supprimer mon compte&nbsp;&raquo;</b> et votre pseudonyme en jeu. Nous traitons la demande sous <b>30 jours</b>.</p>
+    <p lang="de"><b>Per E-Mail (Alternative).</b> Wenn Sie keinen Zugriff mehr auf die App haben, schreiben Sie an <a href="mailto:contact@fortrox.be?subject=Mein%20Konto%20l%C3%B6schen">contact@fortrox.be</a> von der mit Ihrem Konto verknüpften Adresse, mit dem Betreff <b>&bdquo;Mein Konto löschen&ldquo;</b> und Ihrem Benutzernamen. Wir bearbeiten die Anfrage innerhalb von <b>30 Tagen</b>.</p>
+    <p lang="es"><b>Por correo (alternativa).</b> Si ya no tienes acceso a la aplicación, escribe a <a href="mailto:contact@fortrox.be?subject=Eliminar%20mi%20cuenta">contact@fortrox.be</a> desde la dirección vinculada a tu cuenta, con el asunto <b>&laquo;&nbsp;Eliminar mi cuenta&nbsp;&raquo;</b> y tu nombre de usuario en el juego. Tramitamos la solicitud en un plazo de <b>30 días</b>.</p>
+    <p lang="it"><b>Via e-mail (alternativa).</b> Se non hai più accesso all'app, scrivi a <a href="mailto:contact@fortrox.be?subject=Elimina%20il%20mio%20account">contact@fortrox.be</a> dall'indirizzo collegato al tuo account, con oggetto <b>&laquo;&nbsp;Elimina il mio account&nbsp;&raquo;</b> e il tuo nome utente nel gioco. Elaboriamo la richiesta entro <b>30 giorni</b>.</p>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">02</span>What is deleted</h2>
     <h2 lang="fr"><span class="num">02</span>Ce qui est supprimé</h2>
+    <h2 lang="de"><span class="num">02</span>Was gelöscht wird</h2>
+    <h2 lang="es"><span class="num">02</span>Qué se elimina</h2>
+    <h2 lang="it"><span class="num">02</span>Che cosa viene eliminato</h2>
     <p lang="en">When we process your request, the following are <b>permanently erased</b>:</p>
     <p lang="fr">Lorsque nous traitons votre demande, les éléments suivants sont <b>définitivement effacés</b> :</p>
+    <p lang="de">Wenn wir Ihre Anfrage bearbeiten, werden die folgenden Daten <b>endgültig gelöscht</b>:</p>
+    <p lang="es">Cuando tramitamos tu solicitud, se <b>borran definitivamente</b> los siguientes datos:</p>
+    <p lang="it">Quando elaboriamo la tua richiesta, i seguenti elementi vengono <b>cancellati definitivamente</b>:</p>
     <div class="grid two">
       <div class="card">
         <div class="kv-label" lang="en">Account</div>
         <div class="kv-label" lang="fr">Compte</div>
+        <div class="kv-label" lang="de">Konto</div>
+        <div class="kv-label" lang="es">Cuenta</div>
+        <div class="kv-label" lang="it">Account</div>
         <ul lang="en">
           <li>Email address and login credentials</li>
           <li>Username</li>
@@ -139,10 +187,25 @@
           <li>Adresse e-mail et identifiants de connexion</li>
           <li>Pseudonyme</li>
         </ul>
+        <ul lang="de">
+          <li>E-Mail-Adresse und Anmeldedaten</li>
+          <li>Benutzername</li>
+        </ul>
+        <ul lang="es">
+          <li>Dirección de correo y credenciales de acceso</li>
+          <li>Nombre de usuario</li>
+        </ul>
+        <ul lang="it">
+          <li>Indirizzo e-mail e credenziali di accesso</li>
+          <li>Nome utente</li>
+        </ul>
       </div>
       <div class="card">
         <div class="kv-label" lang="en">Game data</div>
         <div class="kv-label" lang="fr">Données de jeu</div>
+        <div class="kv-label" lang="de">Spieldaten</div>
+        <div class="kv-label" lang="es">Datos de juego</div>
+        <div class="kv-label" lang="it">Dati di gioco</div>
         <ul lang="en">
           <li>Planets (archived planets included), resources, fleets, research, cloud save</li>
           <li>Alliance membership (if you founded it, it passes to the oldest member)</li>
@@ -155,6 +218,24 @@
           <li>Vos messages du chat monde, votre boîte de messages, vos blocages</li>
           <li>Vos jetons de notification</li>
         </ul>
+        <ul lang="de">
+          <li>Planeten (einschließlich archivierter Planeten), Ressourcen, Flotten, Forschungen, Online-Speicherstand</li>
+          <li>Mitgliedschaft in einer Allianz (wenn Sie sie gegründet haben, geht sie an das dienstälteste Mitglied über)</li>
+          <li>Ihre Nachrichten im Weltchat, Ihr Postfach, Ihre Sperren</li>
+          <li>Ihre Benachrichtigungs-Tokens</li>
+        </ul>
+        <ul lang="es">
+          <li>Planetas (incluidos los planetas archivados), recursos, flotas, investigaciones, partida guardada en línea</li>
+          <li>Pertenencia a una alianza (si la fundaste tú, pasa al miembro más antiguo)</li>
+          <li>Tus mensajes del chat mundial, tu buzón, tus bloqueos</li>
+          <li>Tus tokens de notificación</li>
+        </ul>
+        <ul lang="it">
+          <li>Pianeti (compresi i pianeti archiviati), risorse, flotte, ricerche, salvataggio online</li>
+          <li>Appartenenza a un'alleanza (se l'hai fondata tu, passa al membro più anziano)</li>
+          <li>I tuoi messaggi della chat globale, la tua casella, i tuoi blocchi</li>
+          <li>I tuoi token di notifica</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -162,6 +243,9 @@
   <section>
     <h2 lang="en"><span class="num">03</span>What may be kept</h2>
     <h2 lang="fr"><span class="num">03</span>Ce qui peut être conservé</h2>
+    <h2 lang="de"><span class="num">03</span>Was aufbewahrt werden kann</h2>
+    <h2 lang="es"><span class="num">03</span>Qué puede conservarse</h2>
+    <h2 lang="it"><span class="num">03</span>Che cosa può essere conservato</h2>
     <ul lang="en">
       <li><b>Private messages you sent</b> stay in the mailbox of the player who received them, until that player deletes their account.</li>
       <li><b>Reports you made</b>, and reports about you, are kept as evidence for moderation (deleted 12 months after they were made), with the usernames they contain.</li>
@@ -174,25 +258,58 @@
       <li>Si vous avez reçu un <b>avertissement ou une exclusion</b> : le pseudonyme, le motif et la date, et une empreinte de votre e-mail (un hachage, jamais l'adresse), <b>2 ans</b> au plus — uniquement pour reconnaître un nouveau compte créé pour contourner une exclusion.</li>
       <li><b>Achats</b> : l'enregistrement de chaque achat (jeton d'achat Google, numéro de commande, produit, date) est conservé, détaché de votre compte, pour qu'un même achat ne puisse jamais être crédité deux fois (anti-triche). Google conserve ses propres données de paiement selon sa propre politique.</li>
     </ul>
+    <ul lang="de">
+      <li><b>Private Nachrichten, die Sie gesendet haben,</b> bleiben im Postfach des Spielers, der sie erhalten hat, bis dieser Spieler sein Konto löscht.</li>
+      <li><b>Meldungen, die Sie gemacht haben,</b> und Meldungen, die Sie betreffen, werden als Beweis für die Moderation aufbewahrt (12 Monate nach ihrer Erstellung gelöscht), mit den darin enthaltenen Benutzernamen.</li>
+      <li>Wenn Sie eine <b>Verwarnung oder einen Ausschluss</b> erhalten haben: der Benutzername, der Grund und das Datum sowie ein Hash-Wert Ihrer E-Mail-Adresse (niemals die Adresse selbst), höchstens <b>2 Jahre</b> lang — ausschließlich, um ein neues Konto zu erkennen, das zur Umgehung eines Ausschlusses erstellt wurde.</li>
+      <li><b>Käufe</b>: Der Eintrag zu jedem Kauf (Google-Kauf-Token, Bestellnummer, Produkt, Datum) wird von Ihrem Konto getrennt aufbewahrt, damit derselbe Kauf niemals zweimal gutgeschrieben werden kann (Betrugsschutz). Google bewahrt seine eigenen Zahlungsdaten gemäß seinen eigenen Richtlinien auf.</li>
+    </ul>
+    <ul lang="es">
+      <li><b>Los mensajes privados que enviaste</b> permanecen en el buzón del jugador que los recibió, hasta que ese jugador elimine su cuenta.</li>
+      <li><b>Las denuncias que hiciste</b>, y las que te afectan, se conservan como prueba para la moderación (se borran 12 meses después de hacerse), con los nombres de usuario que contienen.</li>
+      <li>Si recibiste una <b>advertencia o una expulsión</b>: el nombre de usuario, el motivo y la fecha, y una huella de tu correo (un hash, nunca la dirección), como máximo durante <b>2 años</b> — únicamente para reconocer una cuenta nueva creada para eludir una expulsión.</li>
+      <li><b>Compras</b>: el registro de cada compra (token de compra de Google, número de pedido, producto, fecha) se conserva, desvinculado de tu cuenta, para que una misma compra nunca pueda abonarse dos veces (antifraude). Google conserva sus propios datos de pago según su propia política.</li>
+    </ul>
+    <ul lang="it">
+      <li><b>I messaggi privati che hai inviato</b> restano nella casella del giocatore che li ha ricevuti, finché quel giocatore non elimina il proprio account.</li>
+      <li><b>Le segnalazioni che hai fatto</b>, e quelle che ti riguardano, vengono conservate come prova per la moderazione (eliminate 12 mesi dopo essere state effettuate), con i nomi utente che contengono.</li>
+      <li>Se hai ricevuto un <b>avvertimento o un'espulsione</b>: il nome utente, il motivo e la data, e un'impronta della tua e-mail (un hash, mai l'indirizzo), per <b>2 anni</b> al massimo — unicamente per riconoscere un nuovo account creato per eludere un'espulsione.</li>
+      <li><b>Acquisti</b>: la registrazione di ogni acquisto (token di acquisto di Google, numero d'ordine, prodotto, data) viene conservata, scollegata dal tuo account, affinché uno stesso acquisto non possa mai essere accreditato due volte (antifrode). Google conserva i propri dati di pagamento secondo la propria politica.</li>
+    </ul>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">04</span>Contact</h2>
     <h2 lang="fr"><span class="num">04</span>Contact</h2>
+    <h2 lang="de"><span class="num">04</span>Kontakt</h2>
+    <h2 lang="es"><span class="num">04</span>Contacto</h2>
+    <h2 lang="it"><span class="num">04</span>Contatto</h2>
     <p lang="en">Any question about deleting your account or data:</p>
     <p lang="fr">Toute question sur la suppression de votre compte ou de vos données :</p>
+    <p lang="de">Bei Fragen zur Löschung Ihres Kontos oder Ihrer Daten:</p>
+    <p lang="es">Cualquier duda sobre la eliminación de tu cuenta o de tus datos:</p>
+    <p lang="it">Per qualsiasi domanda sull'eliminazione del tuo account o dei tuoi dati:</p>
     <div class="contact">
       <div class="kv-label" lang="en">Contact address</div>
       <div class="kv-label" lang="fr">Adresse de contact</div>
+      <div class="kv-label" lang="de">Kontaktadresse</div>
+      <div class="kv-label" lang="es">Dirección de contacto</div>
+      <div class="kv-label" lang="it">Indirizzo di contatto</div>
       <a href="mailto:contact@fortrox.be">contact@fortrox.be</a>
     </div>
     <p lang="en" style="margin-top:14px">See also our <a href="index.html">Privacy Policy</a>.</p>
     <p lang="fr" style="margin-top:14px">Voir aussi notre <a href="index.html">politique de confidentialité</a>.</p>
+    <p lang="de" style="margin-top:14px">Siehe auch unsere <a href="index.html">Datenschutzerklärung</a>.</p>
+    <p lang="es" style="margin-top:14px">Consulta también nuestra <a href="index.html">política de privacidad</a>.</p>
+    <p lang="it" style="margin-top:14px">Consulta anche la nostra <a href="index.html">informativa sulla privacy</a>.</p>
   </section>
 
   <footer>
     <span lang="en">FORTROX — Account &amp; Data Deletion &middot; Last updated 4 December 2026 &middot; Contact: contact@fortrox.be</span>
     <span lang="fr">FORTROX — Suppression de compte et de données &middot; Dernière mise à jour le 4 décembre 2026 &middot; Contact : contact@fortrox.be</span>
+    <span lang="de">FORTROX — Löschung von Konto und Daten &middot; Zuletzt aktualisiert am 4. Dezember 2026 &middot; Kontakt: contact@fortrox.be</span>
+    <span lang="es">FORTROX — Eliminación de cuenta y datos &middot; Última actualización: 4 de diciembre de 2026 &middot; Contacto: contact@fortrox.be</span>
+    <span lang="it">FORTROX — Eliminazione di account e dati &middot; Ultimo aggiornamento: 4 dicembre 2026 &middot; Contatto: contact@fortrox.be</span>
   </footer>
 
 </main>
@@ -203,10 +320,13 @@
     document.documentElement.lang = l;
     document.getElementById('btn-en').classList.toggle('active', l === 'en');
     document.getElementById('btn-fr').classList.toggle('active', l === 'fr');
+    document.getElementById('btn-de').classList.toggle('active', l === 'de');
+    document.getElementById('btn-es').classList.toggle('active', l === 'es');
+    document.getElementById('btn-it').classList.toggle('active', l === 'it');
   }
-  // ?lang=fr|en (liens du jeu et du site), sinon la langue du téléphone ; tout le reste -> anglais.
-  var _q = (location.search.match(/[?&]lang=(fr|en)\b/) || [])[1];
-  setLang(_q || ((navigator.language || 'en').slice(0, 2) === 'fr' ? 'fr' : 'en'));
+  // ?lang=fr|en|de|es|it (liens du jeu et du site), sinon la langue du téléphone (fr, de, es, it) ; tout le reste -> anglais.
+  var _q = (location.search.match(/[?&]lang=(fr|en|de|es|it)\b/) || [])[1];
+  setLang(_q || (function (c) { return c === 'fr' || c === 'de' || c === 'es' || c === 'it' ? c : 'en'; })((navigator.language || 'en').slice(0, 2)));
 </script>
 </body>
 </html>

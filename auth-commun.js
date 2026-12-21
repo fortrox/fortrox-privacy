@@ -8,7 +8,7 @@
   var SUPA_URL = 'https://vkzoktpyftovumxtirja.supabase.co';
   // Clé PUBLIQUE (sb_publishable), la même que celle de l'appli : elle ne donne que les droits d'un visiteur. Jamais une clé secrète ici.
   var CLE_PUBLIQUE = 'sb_publishable_scEJLZCkayxMebM4LFT0uQ_-rN05dZr';
-  var MDP_MIN = 6;   // même minimum que l'inscription dans le jeu (src/net/auth.js register)
+  var MDP_MIN = 8;   // même minimum que l'inscription dans le jeu (src/net/auth.js register)
 
   // Quelle page traite quel type de lien (Supabase met `type` dans le lien).
   var PAGE_DU_TYPE = { recovery: 'reset-password.html', signup: 'email-confirmed.html', email: 'email-confirmed.html', invite: 'email-confirmed.html', email_change: 'email-confirmed.html' };
@@ -29,10 +29,10 @@
     return p;
   }
 
-  // Langue : ?lang=fr|en, sinon celle du téléphone ; tout ce qui n'est pas du français -> anglais.
+  // Langue : ?lang=fr|en|de|es|it, sinon celle du téléphone ; tout ce qui n'est ni français, ni allemand, ni espagnol, ni italien -> anglais.
   function langue(p, navLang) {
     var l = String((p && p.lang) || navLang || 'en').slice(0, 2).toLowerCase();
-    return l === 'fr' ? 'fr' : 'en';
+    return l === 'fr' || l === 'de' || l === 'es' || l === 'it' ? l : 'en';
   }
 
   // Lien arrivé sur la MAUVAISE page (ex. adresse par défaut de Supabase) : rend la bonne page, sinon null.
@@ -107,7 +107,7 @@
 
   // Efface le jeton de la barre d'adresse et de l'historique (garde seulement ?lang=).
   function nettoyerAdresse(loc, hist, p) {
-    try { hist.replaceState(null, '', loc.pathname + (p && (p.lang === 'fr' || p.lang === 'en') ? '?lang=' + p.lang : '')); } catch (e) { /* vieux navigateur : rien */ }
+    try { hist.replaceState(null, '', loc.pathname + (p && (p.lang === 'fr' || p.lang === 'en' || p.lang === 'de' || p.lang === 'es' || p.lang === 'it') ? '?lang=' + p.lang : '')); } catch (e) { /* vieux navigateur : rien */ }
   }
 
   racine.FRX_AUTH = { lireLien: lireLien, langue: langue, aiguillage: aiguillage, fabriqueAppel: fabriqueAppel, sessionDuLien: sessionDuLien,

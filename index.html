@@ -25,8 +25,11 @@
   body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.65; -webkit-font-smoothing: antialiased; }
   .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px 80px; }
 
-  body.lang-en [lang="fr"] { display: none; }
-  body.lang-fr [lang="en"] { display: none; }
+  body.lang-en [lang="fr"], body.lang-en [lang="de"], body.lang-en [lang="es"], body.lang-en [lang="it"] { display: none; }
+  body.lang-fr [lang="en"], body.lang-fr [lang="de"], body.lang-fr [lang="es"], body.lang-fr [lang="it"] { display: none; }
+  body.lang-de [lang="en"], body.lang-de [lang="fr"], body.lang-de [lang="es"], body.lang-de [lang="it"] { display: none; }
+  body.lang-es [lang="en"], body.lang-es [lang="fr"], body.lang-es [lang="de"], body.lang-es [lang="it"] { display: none; }
+  body.lang-it [lang="en"], body.lang-it [lang="fr"], body.lang-it [lang="de"], body.lang-it [lang="es"] { display: none; }
 
   header.masthead {
     position: relative; overflow: hidden; border-bottom: 1px solid var(--border);
@@ -82,14 +85,26 @@
       <div class="langtoggle" role="group" aria-label="Language">
         <button type="button" id="btn-en" class="active" onclick="setLang('en')">EN</button>
         <button type="button" id="btn-fr" onclick="setLang('fr')">FR</button>
+        <button type="button" id="btn-de" onclick="setLang('de')">DE</button>
+        <button type="button" id="btn-es" onclick="setLang('es')">ES</button>
+        <button type="button" id="btn-it" onclick="setLang('it')">IT</button>
       </div>
     </div>
     <h1 lang="en">Privacy Policy</h1>
     <h1 lang="fr">Politique de confidentialité</h1>
+    <h1 lang="de">Datenschutzerklärung</h1>
+    <h1 lang="es">Política de privacidad</h1>
+    <h1 lang="it">Informativa sulla privacy</h1>
     <div class="updated" lang="en">Last updated: 10 December 2026</div>
     <div class="updated" lang="fr">Dernière mise à jour : 10 décembre 2026</div>
+    <div class="updated" lang="de">Zuletzt aktualisiert: 10. Dezember 2026</div>
+    <div class="updated" lang="es">Última actualización: 10 de diciembre de 2026</div>
+    <div class="updated" lang="it">Ultimo aggiornamento: 10 dicembre 2026</div>
     <p class="lead" lang="en">This policy explains what data FORTROX collects, why, who it is shared with, how long it is kept, and the rights you have over your information.</p>
     <p class="lead" lang="fr">La présente politique explique quelles données FORTROX collecte, pourquoi, avec qui elles sont partagées, combien de temps elles sont conservées, et les droits dont vous disposez sur vos informations.</p>
+    <p class="lead" lang="de">Diese Datenschutzerklärung erläutert, welche Daten FORTROX erhebt, zu welchem Zweck, mit wem sie geteilt werden, wie lange sie gespeichert werden und welche Rechte Sie in Bezug auf Ihre Daten haben.</p>
+    <p class="lead" lang="es">Esta política explica qué datos recopila FORTROX, por qué, con quién se comparten, durante cuánto tiempo se conservan y qué derechos tienes sobre tu información.</p>
+    <p class="lead" lang="it">Questa informativa spiega quali dati raccoglie FORTROX, perché, con chi vengono condivisi, per quanto tempo vengono conservati e quali diritti hai sulle tue informazioni.</p>
   </div>
 </header>
 
@@ -98,26 +113,47 @@
   <section>
     <h2 lang="en"><span class="num">01</span>Who we are</h2>
     <h2 lang="fr"><span class="num">01</span>Qui sommes-nous</h2>
+    <h2 lang="de"><span class="num">01</span>Wer wir sind</h2>
+    <h2 lang="es"><span class="num">01</span>Quiénes somos</h2>
+    <h2 lang="it"><span class="num">01</span>Chi siamo</h2>
     <p lang="en">FORTROX is a multiplayer space strategy game, available as a mobile app. The data controller for the data described here is:</p>
     <p lang="fr">FORTROX est un jeu de stratégie spatiale multijoueur, disponible sur application mobile. Le responsable du traitement des données décrites ici est :</p>
+    <p lang="de">FORTROX ist ein Multiplayer-Weltraumstrategiespiel, das als mobile App verfügbar ist. Verantwortlicher für die hier beschriebene Verarbeitung der Daten ist:</p>
+    <p lang="es">FORTROX es un juego multijugador de estrategia espacial, disponible como aplicación móvil. El responsable del tratamiento de los datos descritos aquí es:</p>
+    <p lang="it">FORTROX è un gioco di strategia spaziale multiplayer, disponibile come app per dispositivi mobili. Il titolare del trattamento dei dati descritti qui è:</p>
     <div class="contact">
       <div class="kv-label" lang="en">Data controller</div>
       <div class="kv-label" lang="fr">Responsable du traitement</div>
+      <div class="kv-label" lang="de">Verantwortlicher</div>
+      <div class="kv-label" lang="es">Responsable del tratamiento</div>
+      <div class="kv-label" lang="it">Titolare del trattamento</div>
       <div><b>L. Dehaudt (Studio Fortrox)</b></div>
       <div lang="en">Belgium &middot; Contact: <a href="mailto:contact@fortrox.be">contact@fortrox.be</a></div>
       <div lang="fr">Belgique &middot; Contact : <a href="mailto:contact@fortrox.be">contact@fortrox.be</a></div>
+      <div lang="de">Belgien &middot; Kontakt: <a href="mailto:contact@fortrox.be">contact@fortrox.be</a></div>
+      <div lang="es">Bélgica &middot; Contacto: <a href="mailto:contact@fortrox.be">contact@fortrox.be</a></div>
+      <div lang="it">Belgio &middot; Contatto: <a href="mailto:contact@fortrox.be">contact@fortrox.be</a></div>
     </div>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">02</span>Data we collect</h2>
     <h2 lang="fr"><span class="num">02</span>Données que nous collectons</h2>
+    <h2 lang="de"><span class="num">02</span>Daten, die wir erheben</h2>
+    <h2 lang="es"><span class="num">02</span>Datos que recopilamos</h2>
+    <h2 lang="it"><span class="num">02</span>Dati che raccogliamo</h2>
     <p lang="en">We only collect the data necessary to run the game:</p>
     <p lang="fr">Nous collectons uniquement les données nécessaires au fonctionnement du jeu :</p>
+    <p lang="de">Wir erheben ausschließlich die Daten, die für den Betrieb des Spiels erforderlich sind:</p>
+    <p lang="es">Recopilamos únicamente los datos necesarios para el funcionamiento del juego:</p>
+    <p lang="it">Raccogliamo soltanto i dati necessari al funzionamento del gioco:</p>
     <div class="grid two">
       <div class="card">
         <div class="kv-label" lang="en">Account</div>
         <div class="kv-label" lang="fr">Compte</div>
+        <div class="kv-label" lang="de">Konto</div>
+        <div class="kv-label" lang="es">Cuenta</div>
+        <div class="kv-label" lang="it">Account</div>
         <ul lang="en">
           <li>Email address (account creation, login, password reset)</li>
           <li>Password (stored hashed by our authentication provider — we never see it in plain text)</li>
@@ -134,10 +170,37 @@
           <li>Version du règlement du jeu que vous avez acceptée, et la date</li>
           <li>Date de votre dernière connexion (sert aux durées de la section&nbsp;07)</li>
         </ul>
+        <ul lang="de">
+          <li>E-Mail-Adresse (Kontoerstellung, Anmeldung, Passwort vergessen)</li>
+          <li>Passwort (von unserem Authentifizierungsdienstleister als Hash gespeichert – niemals im Klartext einsehbar)</li>
+          <li>Gewählter Benutzername (anderen Spielern angezeigt)</li>
+          <li>Profilfoto, nur wenn Sie sich dafür entscheiden, eines hinzuzufügen (wird mit Ihrem Spielstand gespeichert)</li>
+          <li>Von Ihnen akzeptierte Version der Spielregeln und das Datum</li>
+          <li>Datum Ihrer letzten Anmeldung (dient den Fristen in Abschnitt&nbsp;07)</li>
+        </ul>
+        <ul lang="es">
+          <li>Dirección de correo electrónico (creación de la cuenta, inicio de sesión, contraseña olvidada)</li>
+          <li>Contraseña (almacenada con hash por nuestro proveedor de autenticación; nunca podemos verla en texto claro)</li>
+          <li>Nombre de usuario elegido (visible para los demás jugadores)</li>
+          <li>Foto de perfil, solo si decides añadir una (se guarda con tu partida)</li>
+          <li>Versión de las reglas del juego que has aceptado y la fecha</li>
+          <li>Fecha de tu último inicio de sesión (se usa para los plazos de la sección&nbsp;07)</li>
+        </ul>
+        <ul lang="it">
+          <li>Indirizzo e-mail (creazione dell'account, accesso, password dimenticata)</li>
+          <li>Password (conservata sotto forma di hash dal nostro fornitore di autenticazione; non possiamo mai vederla in chiaro)</li>
+          <li>Nome utente scelto (visibile agli altri giocatori)</li>
+          <li>Foto del profilo, solo se decidi di aggiungerne una (viene salvata insieme alla tua partita)</li>
+          <li>Versione del regolamento del gioco che hai accettato e la data</li>
+          <li>Data del tuo ultimo accesso (serve per i termini della sezione&nbsp;07)</li>
+        </ul>
       </div>
       <div class="card">
         <div class="kv-label" lang="en">Game</div>
         <div class="kv-label" lang="fr">Jeu</div>
+        <div class="kv-label" lang="de">Spiel</div>
+        <div class="kv-label" lang="es">Juego</div>
+        <div class="kv-label" lang="it">Gioco</div>
         <ul lang="en">
           <li>Progress: planets, resources, fleets, research, alliances, game reports</li>
           <li>Cloud save of your game</li>
@@ -148,10 +211,28 @@
           <li>Sauvegarde de votre partie en ligne</li>
           <li>Achats : jeton d'achat Google Play, numéro de commande, produit et ce qu'il vous a donné</li>
         </ul>
+        <ul lang="de">
+          <li>Fortschritt: Planeten, Ressourcen, Flotten, Forschungen, Allianzen, Spielberichte</li>
+          <li>Online-Speicherung Ihres Spielstands</li>
+          <li>Käufe: Google-Play-Kauftoken, Bestellnummer, Produkt und das, was es Ihnen eingebracht hat</li>
+        </ul>
+        <ul lang="es">
+          <li>Progreso: planetas, recursos, flotas, investigaciones, alianzas, informes de juego</li>
+          <li>Copia de seguridad de tu partida en línea</li>
+          <li>Compras: token de compra de Google Play, número de pedido, producto y lo que te ha proporcionado</li>
+        </ul>
+        <ul lang="it">
+          <li>Progressi: pianeti, risorse, flotte, ricerche, alleanze, rapporti di gioco</li>
+          <li>Salvataggio online della tua partita</li>
+          <li>Acquisti: token di acquisto di Google Play, numero d'ordine, prodotto e ciò che ti ha fornito</li>
+        </ul>
       </div>
       <div class="card">
         <div class="kv-label" lang="en">Chat and messages</div>
         <div class="kv-label" lang="fr">Chat et messages</div>
+        <div class="kv-label" lang="de">Chat und Nachrichten</div>
+        <div class="kv-label" lang="es">Chat y mensajes</div>
+        <div class="kv-label" lang="it">Chat e messaggi</div>
         <ul lang="en">
           <li><b>World chat</b>: your messages, your username and the time are visible to <b>all players</b>. If you edit a message, its original text is kept for moderation (never shown to players).</li>
           <li><b>Private and alliance messages</b>: stored in the recipient's mailbox.</li>
@@ -162,10 +243,28 @@
           <li><b>Messages privés et d'alliance</b> : rangés dans la boîte du destinataire.</li>
           <li>La liste des joueurs que vous avez bloqués.</li>
         </ul>
+        <ul lang="de">
+          <li><b>Weltchat</b>: Ihre Nachrichten, Ihr Benutzername und die Uhrzeit sind für <b>alle Spieler</b> sichtbar. Wenn Sie eine Nachricht bearbeiten, wird ihr ursprünglicher Text für die Moderation aufbewahrt (er wird den Spielern nie angezeigt).</li>
+          <li><b>Private Nachrichten und Allianznachrichten</b>: werden im Postfach des Empfängers abgelegt.</li>
+          <li>Die Liste der Spieler, die Sie blockiert haben.</li>
+        </ul>
+        <ul lang="es">
+          <li><b>Chat global</b>: tus mensajes, tu nombre de usuario y la hora son visibles para <b>todos los jugadores</b>. Si editas un mensaje, su texto original se conserva para la moderación (nunca se muestra a los jugadores).</li>
+          <li><b>Mensajes privados y de alianza</b>: se guardan en el buzón del destinatario.</li>
+          <li>La lista de jugadores que has bloqueado.</li>
+        </ul>
+        <ul lang="it">
+          <li><b>Chat globale</b>: i tuoi messaggi, il tuo nome utente e l'ora sono visibili a <b>tutti i giocatori</b>. Se modifichi un messaggio, il testo originale viene conservato per la moderazione (non viene mai mostrato ai giocatori).</li>
+          <li><b>Messaggi privati e dell'alleanza</b>: vengono salvati nella casella del destinatario.</li>
+          <li>L'elenco dei giocatori che hai bloccato.</li>
+        </ul>
       </div>
       <div class="card">
         <div class="kv-label" lang="en">Notifications and security</div>
         <div class="kv-label" lang="fr">Notifications et sécurité</div>
+        <div class="kv-label" lang="de">Benachrichtigungen und Sicherheit</div>
+        <div class="kv-label" lang="es">Notificaciones y seguridad</div>
+        <div class="kv-label" lang="it">Notifiche e sicurezza</div>
         <ul lang="en">
           <li>Notification token (a device identifier), only if you allow notifications, with your choices: which notifications, language, quiet hours and time zone</li>
           <li>Counters of login and password-reset attempts, kept as a fingerprint (hash) of the username, email or IP address — never in plain text</li>
@@ -174,10 +273,25 @@
           <li>Jeton de notification (identifiant d'appareil), uniquement si vous autorisez les notifications, avec vos choix : quelles notifications, langue, heures calmes et fuseau horaire</li>
           <li>Compteurs de tentatives de connexion et de « mot de passe oublié », conservés sous forme d'empreinte (hachage) de l'identifiant, de l'e-mail ou de l'adresse IP — jamais en clair</li>
         </ul>
+        <ul lang="de">
+          <li>Benachrichtigungs-Token (Gerätekennung), nur wenn Sie Benachrichtigungen erlauben, zusammen mit Ihren Einstellungen: welche Benachrichtigungen, Sprache, Ruhezeiten und Zeitzone</li>
+          <li>Zähler für Anmeldeversuche und „Passwort vergessen“-Anfragen, die in Form eines Hash-Werts der Kennung, der E-Mail-Adresse oder der IP-Adresse gespeichert werden – niemals im Klartext</li>
+        </ul>
+        <ul lang="es">
+          <li>Token de notificación (un identificador del dispositivo), solo si permites las notificaciones, junto con tus elecciones: qué notificaciones, idioma, horas de silencio y zona horaria</li>
+          <li>Contadores de intentos de inicio de sesión y de «contraseña olvidada», conservados en forma de huella (hash) del nombre de usuario, del correo electrónico o de la dirección IP; nunca en texto claro</li>
+        </ul>
+        <ul lang="it">
+          <li>Token di notifica (un identificatore del dispositivo), solo se consenti le notifiche, insieme alle tue scelte: quali notifiche, lingua, orari di silenzio e fuso orario</li>
+          <li>Contatori dei tentativi di accesso e di «password dimenticata», conservati sotto forma di impronta (hash) del nome utente, dell'e-mail o dell'indirizzo IP; mai in chiaro</li>
+        </ul>
       </div>
       <div class="card">
         <div class="kv-label" lang="en">Crash and error reports</div>
         <div class="kv-label" lang="fr">Rapports de plantage et d'erreurs</div>
+        <div class="kv-label" lang="de">Absturz- und Fehlerberichte</div>
+        <div class="kv-label" lang="es">Informes de fallos y errores</div>
+        <div class="kv-label" lang="it">Rapporti di arresto anomalo e di errore</div>
         <ul lang="en">
           <li>If the app or the game crashes or hits an error, a report is sent automatically: <b>device model, Android version, game version, and the technical trace of the error</b></li>
           <li>The report contains <b>no username, email, account identifier, IP address or location</b>: it is cleaned before sending, and the service is set not to store IP addresses. A crash of the phone's own system layer can also carry basic technical device information (such as language, time zone or memory)</li>
@@ -186,15 +300,33 @@
           <li>Si l'application ou le jeu plante ou rencontre une erreur, un rapport est envoyé automatiquement : <b>modèle de l'appareil, version d'Android, version du jeu et trace technique de l'erreur</b></li>
           <li>Le rapport ne contient <b>ni pseudonyme, ni e-mail, ni identifiant de compte, ni adresse IP, ni localisation</b> : il est nettoyé avant l'envoi, et le service est réglé pour ne pas stocker les adresses IP. Un plantage de la couche système du téléphone peut aussi porter des informations techniques de base sur l'appareil (langue, fuseau horaire, mémoire)</li>
         </ul>
+        <ul lang="de">
+          <li>Wenn die App oder das Spiel abstürzt oder einen Fehler feststellt, wird automatisch ein Bericht gesendet: <b>Gerätemodell, Android-Version, Spielversion und technische Fehlerspur</b></li>
+          <li>Der Bericht enthält <b>weder Benutzernamen noch E-Mail-Adresse, Konto-Kennung, IP-Adresse oder Standort</b>: Er wird vor dem Versand bereinigt, und der Dienst ist so eingestellt, dass er keine IP-Adressen speichert. Ein Absturz der Systemebene des Telefons kann außerdem grundlegende technische Angaben zum Gerät enthalten (Sprache, Zeitzone, Speicher)</li>
+        </ul>
+        <ul lang="es">
+          <li>Si la aplicación o el juego se bloquea o encuentra un error, se envía un informe automáticamente: <b>modelo del dispositivo, versión de Android, versión del juego y traza técnica del error</b></li>
+          <li>El informe <b>no contiene nombre de usuario, correo electrónico, identificador de cuenta, dirección IP ni ubicación</b>: se depura antes del envío y el servicio está configurado para no almacenar direcciones IP. Un fallo de la capa del sistema del teléfono también puede incluir información técnica básica del dispositivo (idioma, zona horaria, memoria)</li>
+        </ul>
+        <ul lang="it">
+          <li>Se l'app o il gioco si blocca o incontra un errore, viene inviato automaticamente un rapporto: <b>modello del dispositivo, versione di Android, versione del gioco e traccia tecnica dell'errore</b></li>
+          <li>Il rapporto <b>non contiene nome utente, e-mail, identificatore dell'account, indirizzo IP né posizione</b>: viene ripulito prima dell'invio e il servizio è configurato per non memorizzare gli indirizzi IP. Un arresto anomalo dello strato di sistema del telefono può includere anche informazioni tecniche di base sul dispositivo (lingua, fuso orario, memoria)</li>
+        </ul>
       </div>
     </div>
     <p lang="en">We do <b>not</b> collect your precise location, contacts, or advertising identifiers. FORTROX contains <b>no ads</b> and <b>no analytics or tracking tools</b> (the crash reports described above serve only to fix bugs).</p>
     <p lang="fr">Nous ne collectons <b>pas</b> votre localisation précise, vos contacts, ni d'identifiants publicitaires. FORTROX ne contient <b>aucune publicité</b> et <b>aucun outil de statistiques ou de pistage</b> (les rapports de plantage décrits ci-dessus ne servent qu'à corriger les bugs).</p>
+    <p lang="de">Wir erheben <b>weder</b> Ihren genauen Standort, noch Ihre Kontakte oder Werbekennungen. FORTROX enthält <b>keinerlei Werbung</b> und <b>keine Statistik- oder Tracking-Tools</b> (die oben beschriebenen Absturzberichte dienen ausschließlich der Behebung von Fehlern).</p>
+    <p lang="es"><b>No</b> recopilamos tu ubicación exacta, tus contactos ni identificadores publicitarios. FORTROX <b>no contiene publicidad</b> ni <b>herramientas de estadísticas o de seguimiento</b> (los informes de fallos descritos arriba solo sirven para corregir errores).</p>
+    <p lang="it"><b>Non</b> raccogliamo la tua posizione esatta, i tuoi contatti né identificatori pubblicitari. FORTROX <b>non contiene pubblicità</b> né <b>strumenti di statistica o di tracciamento</b> (i rapporti di arresto anomalo descritti sopra servono solo a correggere gli errori).</p>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">03</span>Why we use it</h2>
     <h2 lang="fr"><span class="num">03</span>Pourquoi nous les utilisons</h2>
+    <h2 lang="de"><span class="num">03</span>Wofür wir sie verwenden</h2>
+    <h2 lang="es"><span class="num">03</span>Para qué los usamos</h2>
+    <h2 lang="it"><span class="num">03</span>Perché li utilizziamo</h2>
     <ul lang="en">
       <li><b>Create and manage your account</b> and save your progress in the cloud.</li>
       <li><b>Run multiplayer</b>: shared galaxy, alliances, battles, world chat and player-to-player messaging.</li>
@@ -211,11 +343,38 @@
       <li><b>Protéger le jeu et ses joueurs</b> : sécurité des comptes, modération du chat et des messages, prévention de la triche, des abus et du contournement d'une exclusion.</li>
       <li><b>Corriger les bugs</b> : les rapports de plantage et d'erreurs nous permettent de trouver et de corriger les problèmes de l'application. Ils ne servent ni aux statistiques, ni à la publicité, ni au profilage.</li>
     </ul>
+    <ul lang="de">
+      <li><b>Ihr Konto erstellen und verwalten</b> und Ihren Fortschritt in der Cloud sichern.</li>
+      <li><b>Den Mehrspielerbetrieb ermöglichen</b>: gemeinsame Galaxie, Allianzen, Kämpfe, Weltchat und Nachrichten zwischen Spielern.</li>
+      <li><b>In-App-Käufe abwickeln</b> und Ihnen deren Inhalt bereitstellen.</li>
+      <li><b>Die von Ihnen gewählten Benachrichtigungen senden</b> (Angriff im Anflug, Spionage, Flotte zurückgekehrt …).</li>
+      <li><b>Das Spiel und seine Spieler schützen</b>: Kontosicherheit, Moderation von Chat und Nachrichten, Verhinderung von Betrug, Missbrauch und der Umgehung eines Ausschlusses.</li>
+      <li><b>Fehler beheben</b>: Absturz- und Fehlerberichte ermöglichen es uns, Probleme der App zu finden und zu beheben. Sie dienen weder der Statistik noch der Werbung noch dem Profiling.</li>
+    </ul>
+    <ul lang="es">
+      <li><b>Crear y gestionar tu cuenta</b> y guardar tu progreso en la nube.</li>
+      <li><b>Hacer funcionar el modo multijugador</b>: galaxia compartida, alianzas, combates, chat global y mensajería entre jugadores.</li>
+      <li><b>Tramitar las compras integradas</b> y entregarte su contenido.</li>
+      <li><b>Enviar las notificaciones que has elegido</b> (ataque inminente, espionaje, flota de regreso…).</li>
+      <li><b>Proteger el juego y a sus jugadores</b>: seguridad de las cuentas, moderación del chat y de los mensajes, prevención de trampas, abusos y de la elusión de una expulsión.</li>
+      <li><b>Corregir errores</b>: los informes de fallos y errores nos permiten encontrar y corregir los problemas de la aplicación. No se utilizan para estadísticas, publicidad ni elaboración de perfiles.</li>
+    </ul>
+    <ul lang="it">
+      <li><b>Creare e gestire il tuo account</b> e salvare i tuoi progressi nel cloud.</li>
+      <li><b>Far funzionare la modalità multiplayer</b>: galassia condivisa, alleanze, combattimenti, chat globale e messaggistica tra giocatori.</li>
+      <li><b>Elaborare gli acquisti in-app</b> e consegnarti il relativo contenuto.</li>
+      <li><b>Inviarti le notifiche che hai scelto</b> (attacco imminente, spionaggio, flotta di ritorno…).</li>
+      <li><b>Proteggere il gioco e i suoi giocatori</b>: sicurezza degli account, moderazione della chat e dei messaggi, prevenzione di imbrogli, abusi e dell'elusione di un'espulsione.</li>
+      <li><b>Correggere gli errori</b>: i rapporti di arresto anomalo e di errore ci permettono di trovare e correggere i problemi dell'app. Non vengono usati per statistiche, pubblicità o profilazione.</li>
+    </ul>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">04</span>Legal basis (GDPR)</h2>
     <h2 lang="fr"><span class="num">04</span>Base légale (RGPD)</h2>
+    <h2 lang="de"><span class="num">04</span>Rechtsgrundlage (DSGVO)</h2>
+    <h2 lang="es"><span class="num">04</span>Base jurídica (RGPD)</h2>
+    <h2 lang="it"><span class="num">04</span>Base giuridica (GDPR)</h2>
     <ul lang="en">
       <li><b>Performance of the contract</b>: your account, the game, the chat, purchases.</li>
       <li><b>Our legitimate interest</b>: security, moderation, keeping reports as evidence, the email fingerprint used against ban evasion, and crash and error reports used to fix bugs.</li>
@@ -228,22 +387,55 @@
       <li><b>Obligation légale</b>, lorsqu'une loi nous impose de conserver ou de transmettre des données.</li>
       <li><b>Votre consentement</b> : les notifications. Vous pouvez le retirer à tout moment dans les réglages du jeu ou d'Android.</li>
     </ul>
+    <ul lang="de">
+      <li><b>Vertragserfüllung</b>: Ihr Konto, das Spiel, der Chat, die Käufe.</li>
+      <li><b>Unser berechtigtes Interesse</b>: Sicherheit, Moderation, Aufbewahrung von Meldungen als Beweismittel, Hash-Wert der E-Mail-Adresse gegen die Umgehung eines Ausschlusses, Absturz- und Fehlerberichte zur Behebung von Fehlern.</li>
+      <li><b>Rechtliche Verpflichtung</b>, wenn uns ein Gesetz verpflichtet, Daten aufzubewahren oder zu übermitteln.</li>
+      <li><b>Ihre Einwilligung</b>: die Benachrichtigungen. Sie können sie jederzeit in den Einstellungen des Spiels oder von Android widerrufen.</li>
+    </ul>
+    <ul lang="es">
+      <li><b>Ejecución del contrato</b>: tu cuenta, el juego, el chat, las compras.</li>
+      <li><b>Nuestro interés legítimo</b>: seguridad, moderación, conservación de las denuncias como prueba, huella del correo electrónico contra la elusión de una expulsión, informes de fallos y errores para corregir errores.</li>
+      <li><b>Obligación legal</b>, cuando una ley nos obliga a conservar o transmitir datos.</li>
+      <li><b>Tu consentimiento</b>: las notificaciones. Puedes retirarlo en cualquier momento en los ajustes del juego o de Android.</li>
+    </ul>
+    <ul lang="it">
+      <li><b>Esecuzione del contratto</b>: il tuo account, il gioco, la chat, gli acquisti.</li>
+      <li><b>Il nostro legittimo interesse</b>: sicurezza, moderazione, conservazione delle segnalazioni come prova, impronta dell'e-mail contro l'elusione di un'espulsione, rapporti di arresto anomalo e di errore per correggere gli errori.</li>
+      <li><b>Obbligo di legge</b>, quando una legge ci impone di conservare o trasmettere dei dati.</li>
+      <li><b>Il tuo consenso</b>: le notifiche. Puoi ritirarlo in qualsiasi momento nelle impostazioni del gioco o di Android.</li>
+    </ul>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">05</span>Chat moderation</h2>
     <h2 lang="fr"><span class="num">05</span>Modération du chat</h2>
+    <h2 lang="de"><span class="num">05</span>Moderation des Chats</h2>
+    <h2 lang="es"><span class="num">05</span>Moderación del chat</h2>
+    <h2 lang="it"><span class="num">05</span>Moderazione della chat</h2>
     <p lang="en">The world chat and messages follow the game rules, which you accept in the game. Any player can <b>block</b> another player or <b>report</b> a message or a player. A report contains who reported, who is reported, the reason, and a copy of the messages concerned; it is read by the FORTROX moderation team (people, not an automatic system).</p>
     <p lang="fr">Le chat monde et les messages suivent le règlement du jeu, que vous acceptez dans le jeu. Tout joueur peut <b>bloquer</b> un autre joueur ou <b>signaler</b> un message ou un joueur. Un signalement contient qui signale, qui est signalé, le motif et une copie des messages concernés ; il est lu par l'équipe de modération de FORTROX (des personnes, pas un système automatique).</p>
+    <p lang="de">Der Weltchat und die Nachrichten unterliegen den Spielregeln, die Sie im Spiel akzeptieren. Jeder Spieler kann einen anderen Spieler <b>blockieren</b> oder eine Nachricht oder einen Spieler <b>melden</b>. Eine Meldung enthält, wer meldet, wer gemeldet wird, den Grund und eine Kopie der betroffenen Nachrichten; sie wird vom Moderationsteam von FORTROX gelesen (von Menschen, nicht von einem automatischen System).</p>
+    <p lang="es">El chat global y los mensajes se rigen por las reglas del juego, que aceptas dentro del juego. Cualquier jugador puede <b>bloquear</b> a otro jugador o <b>denunciar</b> un mensaje o a un jugador. Una denuncia contiene quién denuncia, a quién se denuncia, el motivo y una copia de los mensajes afectados; la lee el equipo de moderación de FORTROX (personas, no un sistema automático).</p>
+    <p lang="it">La chat globale e i messaggi sono regolati dal regolamento del gioco, che accetti all'interno del gioco. Ogni giocatore può <b>bloccare</b> un altro giocatore o <b>segnalare</b> un messaggio o un giocatore. Una segnalazione contiene chi segnala, chi viene segnalato, il motivo e una copia dei messaggi interessati; viene letta dal team di moderazione di FORTROX (persone, non un sistema automatico).</p>
     <p lang="en">After a report, the moderation team may give a <b>warning</b> or an <b>exclusion</b>. We then keep the username, the reason and the date, and a <b>fingerprint of your email address</b> (a SHA-256 hash, never the address itself). This fingerprint only lets us recognise a new account created with the same email to get around an exclusion. You can contest a decision by writing to the address in section&nbsp;01.</p>
     <p lang="fr">Après un signalement, l'équipe de modération peut donner un <b>avertissement</b> ou une <b>exclusion</b>. Nous conservons alors le pseudonyme, le motif et la date, ainsi qu'une <b>empreinte de votre adresse e-mail</b> (un hachage SHA-256, jamais l'adresse elle-même). Cette empreinte sert uniquement à reconnaître un nouveau compte créé avec le même e-mail pour contourner une exclusion. Vous pouvez contester une décision en écrivant à l'adresse de la section&nbsp;01.</p>
+    <p lang="de">Nach einer Meldung kann das Moderationsteam eine <b>Verwarnung</b> oder einen <b>Ausschluss</b> aussprechen. Wir speichern dann den Benutzernamen, den Grund und das Datum sowie einen <b>Hash-Wert Ihrer E-Mail-Adresse</b> (einen SHA-256-Hash, niemals die Adresse selbst). Dieser Hash-Wert dient ausschließlich dazu, ein neues Konto zu erkennen, das mit derselben E-Mail-Adresse erstellt wurde, um einen Ausschluss zu umgehen. Sie können eine Entscheidung anfechten, indem Sie an die Adresse in Abschnitt&nbsp;01 schreiben.</p>
+    <p lang="es">Tras una denuncia, el equipo de moderación puede imponer una <b>advertencia</b> o una <b>expulsión</b>. Entonces conservamos el nombre de usuario, el motivo y la fecha, así como una <b>huella de tu dirección de correo electrónico</b> (un hash SHA-256, nunca la dirección en sí). Esta huella sirve únicamente para reconocer una cuenta nueva creada con el mismo correo electrónico para eludir una expulsión. Puedes impugnar una decisión escribiendo a la dirección de la sección&nbsp;01.</p>
+    <p lang="it">In seguito a una segnalazione, il team di moderazione può applicare un <b>avvertimento</b> o un'<b>espulsione</b>. In tal caso conserviamo il nome utente, il motivo e la data, nonché un'<b>impronta del tuo indirizzo e-mail</b> (un hash SHA-256, mai l'indirizzo stesso). Questa impronta serve unicamente a riconoscere un nuovo account creato con la stessa e-mail per eludere un'espulsione. Puoi contestare una decisione scrivendo all'indirizzo della sezione&nbsp;01.</p>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">06</span>Who we share it with</h2>
     <h2 lang="fr"><span class="num">06</span>Avec qui elles sont partagées</h2>
+    <h2 lang="de"><span class="num">06</span>Mit wem sie geteilt werden</h2>
+    <h2 lang="es"><span class="num">06</span>Con quién los compartimos</h2>
+    <h2 lang="it"><span class="num">06</span>Con chi li condividiamo</h2>
     <p lang="en">We never sell your data and never share it for advertising. We use only providers strictly necessary to the service:</p>
     <p lang="fr">Nous ne vendons jamais vos données et ne les partageons pas à des fins publicitaires. Nous faisons appel uniquement à des prestataires strictement nécessaires au service :</p>
+    <p lang="de">Wir verkaufen Ihre Daten niemals und geben sie nicht zu Werbezwecken weiter. Wir ziehen ausschließlich Dienstleister heran, die für den Dienst unbedingt erforderlich sind:</p>
+    <p lang="es">Nunca vendemos tus datos ni los compartimos con fines publicitarios. Recurrimos únicamente a proveedores estrictamente necesarios para el servicio:</p>
+    <p lang="it">Non vendiamo mai i tuoi dati né li condividiamo a fini pubblicitari. Ci affidiamo soltanto a fornitori strettamente necessari al servizio:</p>
     <ul lang="en">
       <li><b>Supabase</b> — hosting of the database, the accounts and the game server.</li>
       <li><b>Brevo</b> — sends the account emails (password reset, email confirmation, warning before an inactive account is deleted): it receives your email address and the content of the email.</li>
@@ -260,13 +452,43 @@
       <li><b>Sentry</b> — reçoit les rapports de plantage et d'erreurs décrits à la section&nbsp;02, pour nous aider à corriger les bugs. Les données sont hébergées dans l'<b>Union européenne</b> (Sentry, organisation « fortrox ») ; le service est réglé pour ne pas stocker les adresses IP (règle côté Sentry). Sentry est une société américaine : voir les transferts ci-dessous.</li>
       <li><b>GitHub Pages</b> — héberge ces pages web (confidentialité, suppression du compte, nouveau mot de passe).</li>
     </ul>
+    <ul lang="de">
+      <li><b>Supabase</b> – Hosting der Datenbank, der Konten und des Spielservers.</li>
+      <li><b>Brevo</b> – Versand der Konto-E-Mails (Passwort vergessen, Bestätigung der E-Mail-Adresse, Warnung vor der Löschung eines inaktiven Kontos): erhält Ihre E-Mail-Adresse und den Inhalt der E-Mail.</li>
+      <li><b>Google</b> – <b>Google Play Billing</b> wickelt die Zahlungen für In-App-Käufe ab (wir erhalten nur ein Token zur Überprüfung des Kaufs, niemals Ihre Bankdaten); <b>Firebase Cloud Messaging</b> leitet die Benachrichtigungen an Android-Telefone weiter.</li>
+      <li><b>Expo</b> (Expo-Benachrichtigungsdienst) – leitet die Benachrichtigungen mithilfe Ihres Benachrichtigungs-Tokens an Google weiter; die App lädt außerdem ihre Updates von Expo herunter.</li>
+      <li><b>Sentry</b> – erhält die in Abschnitt&nbsp;02 beschriebenen Absturz- und Fehlerberichte, um uns bei der Behebung von Fehlern zu helfen. Die Daten werden in der <b>Europäischen Union</b> gehostet (Sentry, Organisation „fortrox“); der Dienst ist so eingestellt, dass er keine IP-Adressen speichert (Einstellung auf Seiten von Sentry). Sentry ist ein US-amerikanisches Unternehmen: siehe die Übermittlungen weiter unten.</li>
+      <li><b>GitHub Pages</b> – hostet diese Webseiten (Datenschutz, Kontolöschung, neues Passwort).</li>
+    </ul>
+    <ul lang="es">
+      <li><b>Supabase</b> — alojamiento de la base de datos, de las cuentas y del servidor del juego.</li>
+      <li><b>Brevo</b> — envío de los correos electrónicos de la cuenta (contraseña olvidada, confirmación del correo electrónico, aviso antes de la eliminación de una cuenta inactiva): recibe tu dirección de correo electrónico y el contenido del mensaje.</li>
+      <li><b>Google</b> — <b>Google Play Billing</b> procesa los pagos de las compras integradas (solo recibimos un token para verificar la compra, nunca tus datos bancarios); <b>Firebase Cloud Messaging</b> entrega las notificaciones a los teléfonos Android.</li>
+      <li><b>Expo</b> (servicio de notificaciones de Expo) — transmite las notificaciones a Google mediante tu token de notificación; la aplicación también descarga sus actualizaciones desde Expo.</li>
+      <li><b>Sentry</b> — recibe los informes de fallos y errores descritos en la sección&nbsp;02, para ayudarnos a corregir errores. Los datos se alojan en la <b>Unión Europea</b> (Sentry, organización «fortrox»); el servicio está configurado para no almacenar direcciones IP (regla por parte de Sentry). Sentry es una empresa estadounidense: véanse las transferencias más abajo.</li>
+      <li><b>GitHub Pages</b> — aloja estas páginas web (privacidad, eliminación de la cuenta, nueva contraseña).</li>
+    </ul>
+    <ul lang="it">
+      <li><b>Supabase</b> — hosting del database, degli account e del server di gioco.</li>
+      <li><b>Brevo</b> — invio delle e-mail dell'account (password dimenticata, conferma dell'e-mail, avviso prima dell'eliminazione di un account inattivo): riceve il tuo indirizzo e-mail e il contenuto del messaggio.</li>
+      <li><b>Google</b> — <b>Google Play Billing</b> elabora i pagamenti degli acquisti in-app (riceviamo solo un token per verificare l'acquisto, mai i tuoi dati bancari); <b>Firebase Cloud Messaging</b> consegna le notifiche ai telefoni Android.</li>
+      <li><b>Expo</b> (servizio di notifiche di Expo) — trasmette le notifiche a Google tramite il tuo token di notifica; l'app scarica da Expo anche i propri aggiornamenti.</li>
+      <li><b>Sentry</b> — riceve i rapporti di arresto anomalo e di errore descritti nella sezione&nbsp;02, per aiutarci a correggere gli errori. I dati sono ospitati nell'<b>Unione europea</b> (Sentry, organizzazione «fortrox»); il servizio è configurato per non memorizzare gli indirizzi IP (regola impostata presso Sentry). Sentry è un'azienda statunitense: vedi i trasferimenti qui sotto.</li>
+      <li><b>GitHub Pages</b> — ospita queste pagine web (privacy, eliminazione dell'account, nuova password).</li>
+    </ul>
     <p lang="en">Some of these providers are based in the United States. Transfers outside the European Union rely on the safeguards provided by the GDPR (European Commission standard contractual clauses or the EU-US Data Privacy Framework).</p>
     <p lang="fr">Certains de ces prestataires sont établis aux États-Unis. Les transferts hors de l'Union européenne reposent sur les garanties prévues par le RGPD (clauses contractuelles types de la Commission européenne ou cadre de protection des données UE–États-Unis).</p>
+    <p lang="de">Einige dieser Dienstleister haben ihren Sitz in den Vereinigten Staaten. Die Übermittlungen außerhalb der Europäischen Union beruhen auf den von der DSGVO vorgesehenen Garantien (Standardvertragsklauseln der Europäischen Kommission oder Datenschutzrahmen EU–USA).</p>
+    <p lang="es">Algunos de estos proveedores están establecidos en Estados Unidos. Las transferencias fuera de la Unión Europea se basan en las garantías previstas por el RGPD (cláusulas contractuales tipo de la Comisión Europea o Marco de Privacidad de Datos UE-EE. UU.).</p>
+    <p lang="it">Alcuni di questi fornitori hanno sede negli Stati Uniti. I trasferimenti al di fuori dell'Unione europea si basano sulle garanzie previste dal GDPR (clausole contrattuali tipo della Commissione europea o EU-U.S. Data Privacy Framework).</p>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">07</span>How long we keep it</h2>
     <h2 lang="fr"><span class="num">07</span>Durée de conservation</h2>
+    <h2 lang="de"><span class="num">07</span>Speicherdauer</h2>
+    <h2 lang="es"><span class="num">07</span>Plazo de conservación</h2>
+    <h2 lang="it"><span class="num">07</span>Periodo di conservazione</h2>
     <ul lang="en">
       <li><b>Your account</b>: as long as you play.</li>
       <li><b>Inactivity</b>: <b>vacation mode</b> (in the game settings) prevents the steps below. After <b>3 days</b> without logging in, the <b>production of your planets is frozen</b> (nothing is lost or destroyed and it resumes when you come back; your planets stay visible and can be attacked); after <b>90 days</b>, we send you a <b>warning email</b>; after <b>120 days</b>, your planets are <b>archived in full</b> (buildings, fleets, defences, resources, moons) and removed from the map; your account and research are kept. When you come back, <b>your planets are given back to you</b>: if a slot has been taken in the meantime, the planet is placed on a free slot (in the same galaxy if possible) and a message tells you so. The archive of an account that has <b>never made a purchase</b> is deleted <b>1 year</b> later, together with the account. <b>Every account</b>, even with purchases, is deleted after <b>3 years</b> without logging in; we first send you a <b>warning email 30 days before</b>, and no account is deleted without that email having been sent.</li>
@@ -297,20 +519,77 @@
       <li><b>Rapports de plantage et d'erreurs</b> : <b>30 jours</b> (durée de conservation de la formule gratuite de Sentry), puis effacés automatiquement.</li>
       <li><b>Journaux techniques</b> de nos prestataires : quelques jours.</li>
     </ul>
+    <ul lang="de">
+      <li><b>Ihr Konto</b>: solange Sie spielen.</li>
+      <li><b>Inaktivität</b>: Der <b>Urlaubsmodus</b> (in den Spieleinstellungen) verhindert die nachfolgenden Schritte. Nach <b>3 Tagen</b> ohne Anmeldung wird die <b>Produktion Ihrer Planeten eingefroren</b> (nichts geht verloren oder wird zerstört, sie läuft bei Ihrer Rückkehr weiter; Ihre Planeten bleiben sichtbar und können angegriffen werden); nach <b>90 Tagen</b> senden wir Ihnen eine <b>Warn-E-Mail</b>; nach <b>120 Tagen</b> werden Ihre Planeten <b>vollständig archiviert</b> (Gebäude, Flotten, Verteidigungsanlagen, Ressourcen, Monde) und von der Karte entfernt; Ihr Konto und Ihre Forschungen bleiben erhalten. Bei Ihrer Rückkehr <b>werden Ihnen Ihre Planeten zurückgegeben</b>: Wurde ein Platz in der Zwischenzeit belegt, wird der Planet auf einen freien Platz gesetzt (wenn möglich in derselben Galaxie), und eine Nachricht erklärt Ihnen dies. Das Archiv eines Kontos, das <b>nie einen Kauf getätigt hat</b>, wird <b>1 Jahr</b> später zusammen mit dem Konto gelöscht. <b>Jedes Konto</b>, auch mit Käufen, wird nach <b>3 Jahren</b> ohne Anmeldung gelöscht; wir senden Ihnen zuvor eine <b>Warn-E-Mail 30 Tage vorher</b>, und kein Konto wird gelöscht, ohne dass diese E-Mail gesendet wurde.</li>
+      <li><b>Kontolöschung</b>: sofort im Spiel (Einstellungen); innerhalb von <b>30 Tagen</b> bei einer Anfrage per E-Mail.</li>
+      <li><b>Weltchat</b>: Es werden nur die <b>500 neuesten Nachrichten</b> aufbewahrt; ältere werden automatisch gelöscht. Ihre Nachrichten werden zusammen mit Ihrem Konto gelöscht.</li>
+      <li><b>Spielberichte und Systemnachrichten</b>: werden <b>30 Tage</b> nach ihrem Versand automatisch gelöscht. <b>Moderationsverwarnungen</b>, die in Ihrem Postfach angezeigt werden: werden <b>12 Monate</b> nach ihrem Versand automatisch gelöscht. <b>Private Nachrichten</b> zwischen Spielern: werden <b>6 Monate</b> nach ihrem Versand automatisch gelöscht. Nicht abgeholte Geschenke, die in einem Postfach warten, werden von dieser Bereinigung nicht gelöscht. Alles wird außerdem zusammen mit dem Konto des Empfängers gelöscht.</li>
+      <li><b>Meldungen</b>: werden <b>12 Monate</b> nach ihrer Abgabe gelöscht.</li>
+      <li><b>Von der Moderation ausgeblendete Chatnachrichten</b>: werden <b>2 Jahre</b> als Beweismittel aufbewahrt und danach gelöscht.</li>
+      <li><b>Verwarnungen und Ausschlüsse</b>: Grund und Datum werden höchstens <b>2 Jahre</b> aufbewahrt, einschließlich des Hash-Werts der E-Mail-Adresse. Ein noch laufender Ausschluss bleibt, ohne seinen Grund, vermerkt, solange er andauert.</li>
+      <li><b>Zähler für Anmeldeversuche und „Passwort vergessen“-Anfragen</b>: etwa <b>30 Minuten</b>.</li>
+      <li><b>Benachrichtigungs-Token</b>: bis zu Ihrer Abmeldung, der Deinstallation der App oder der Löschung Ihres Kontos.</li>
+      <li><b>Käufe</b>: Der Datensatz jedes Kaufs (Google-Kauftoken, Bestellnummer, Produkt, Datum) wird <b>nach der Löschung Ihres Kontos aufbewahrt</b>, von diesem losgelöst, damit ein und derselbe Kauf nie zweimal gutgeschrieben werden kann (Betrugsschutz). Google speichert seine eigenen Zahlungsdaten gemäß seiner eigenen Richtlinie.</li>
+      <li><b>Absturz- und Fehlerberichte</b>: <b>30 Tage</b> (Speicherdauer des kostenlosen Tarifs von Sentry), danach werden sie automatisch gelöscht.</li>
+      <li><b>Technische Protokolle</b> unserer Dienstleister: einige Tage.</li>
+    </ul>
+    <ul lang="es">
+      <li><b>Tu cuenta</b>: mientras juegues.</li>
+      <li><b>Inactividad</b>: el <b>modo vacaciones</b> (en los ajustes del juego) impide los pasos siguientes. Tras <b>3 días</b> sin iniciar sesión, la <b>producción de tus planetas se congela</b> (no se pierde ni se destruye nada y se reanuda cuando vuelves; tus planetas siguen siendo visibles y pueden ser atacados); tras <b>90 días</b>, te enviamos un <b>correo electrónico de aviso</b>; tras <b>120 días</b>, tus planetas se <b>archivan por completo</b> (edificios, flotas, defensas, recursos, lunas) y se retiran del mapa; tu cuenta y tus investigaciones se conservan. Cuando vuelves, <b>se te devuelven tus planetas</b>: si entretanto se ha ocupado una posición, el planeta se coloca en una posición libre (en la misma galaxia, si es posible) y un mensaje te lo explica. El archivo de una cuenta que <b>nunca ha realizado ninguna compra</b> se elimina <b>1 año</b> después, junto con la cuenta. <b>Toda cuenta</b>, incluso con compras, se elimina tras <b>3 años</b> sin iniciar sesión; antes te enviamos un <b>correo electrónico de aviso 30 días antes</b>, y ninguna cuenta se elimina sin que se haya enviado ese correo.</li>
+      <li><b>Eliminación de la cuenta</b>: inmediata desde el juego (Ajustes); en un plazo de <b>30 días</b> si la solicitas por correo electrónico.</li>
+      <li><b>Chat global</b>: solo se conservan los <b>500 mensajes más recientes</b>; los más antiguos se eliminan automáticamente. Tus mensajes se eliminan junto con tu cuenta.</li>
+      <li><b>Informes de juego y mensajes del sistema</b>: se eliminan automáticamente <b>30 días</b> después de su envío. <b>Advertencias de moderación</b> mostradas en tu buzón: se eliminan automáticamente <b>12 meses</b> después de su envío. <b>Mensajes privados</b> entre jugadores: se eliminan automáticamente <b>6 meses</b> después de su envío. Los regalos sin reclamar que esperan en un buzón no se eliminan con esta limpieza. Todo se elimina también junto con la cuenta del destinatario.</li>
+      <li><b>Denuncias</b>: se eliminan <b>12 meses</b> después de haberse presentado.</li>
+      <li><b>Mensajes del chat ocultados por la moderación</b>: se conservan <b>2 años</b> como prueba y después se eliminan.</li>
+      <li><b>Advertencias y expulsiones</b>: el motivo y la fecha se conservan <b>2 años</b> como máximo, incluida la huella del correo electrónico. Una expulsión que sigue vigente permanece registrada, sin su motivo, mientras dure.</li>
+      <li><b>Contadores de intentos de inicio de sesión y de «contraseña olvidada»</b>: unos <b>30 minutos</b>.</li>
+      <li><b>Token de notificación</b>: hasta que cierres sesión, desinstales la aplicación o elimines tu cuenta.</li>
+      <li><b>Compras</b>: el registro de cada compra (token de compra de Google, número de pedido, producto, fecha) se <b>conserva tras la eliminación de tu cuenta</b>, desvinculado de ella, para que una misma compra nunca pueda abonarse dos veces (antifraude). Google conserva sus propios datos de pago según su propia política.</li>
+      <li><b>Informes de fallos y errores</b>: <b>30 días</b> (plazo de conservación del plan gratuito de Sentry); después se eliminan automáticamente.</li>
+      <li><b>Registros técnicos</b> de nuestros proveedores: unos pocos días.</li>
+    </ul>
+    <ul lang="it">
+      <li><b>Il tuo account</b>: finché giochi.</li>
+      <li><b>Inattività</b>: la <b>modalità vacanza</b> (nelle impostazioni del gioco) impedisce i passaggi seguenti. Dopo <b>3 giorni</b> senza accedere, la <b>produzione dei tuoi pianeti viene congelata</b> (non viene perso né distrutto nulla e riprende quando torni; i tuoi pianeti restano visibili e possono essere attaccati); dopo <b>90 giorni</b> ti inviamo un'<b>e-mail di avviso</b>; dopo <b>120 giorni</b> i tuoi pianeti vengono <b>archiviati per intero</b> (edifici, flotte, difese, risorse, lune) e rimossi dalla mappa; il tuo account e le tue ricerche vengono conservati. Quando torni, <b>i tuoi pianeti ti vengono restituiti</b>: se nel frattempo una posizione è stata occupata, il pianeta viene collocato in una posizione libera (nella stessa galassia, se possibile) e un messaggio te lo spiega. L'archivio di un account che <b>non ha mai effettuato alcun acquisto</b> viene eliminato dopo <b>1 anno</b>, insieme all'account. <b>Qualsiasi account</b>, anche con acquisti, viene eliminato dopo <b>3 anni</b> senza accessi; prima ti inviamo un'<b>e-mail di avviso 30 giorni prima</b>, e nessun account viene eliminato senza che questa e-mail sia stata inviata.</li>
+      <li><b>Eliminazione dell'account</b>: immediata dal gioco (Impostazioni); entro <b>30 giorni</b> se la richiedi via e-mail.</li>
+      <li><b>Chat globale</b>: vengono conservati solo i <b>500 messaggi più recenti</b>; quelli più vecchi vengono eliminati automaticamente. I tuoi messaggi vengono eliminati insieme al tuo account.</li>
+      <li><b>Rapporti di gioco e messaggi di sistema</b>: eliminati automaticamente <b>30 giorni</b> dopo l'invio. <b>Avvertimenti di moderazione</b> mostrati nella tua casella: eliminati automaticamente <b>12 mesi</b> dopo l'invio. <b>Messaggi privati</b> tra giocatori: eliminati automaticamente <b>6 mesi</b> dopo l'invio. I regali non ancora ritirati che aspettano in una casella non vengono eliminati da questa pulizia. Tutto viene eliminato anche insieme all'account del destinatario.</li>
+      <li><b>Segnalazioni</b>: eliminate <b>12 mesi</b> dopo essere state effettuate.</li>
+      <li><b>Messaggi della chat nascosti dalla moderazione</b>: conservati <b>2 anni</b> come prova, poi eliminati.</li>
+      <li><b>Avvertimenti ed espulsioni</b>: il motivo e la data vengono conservati per <b>2 anni</b> al massimo, compresa l'impronta dell'e-mail. Un'espulsione ancora in corso resta registrata, senza il suo motivo, per tutta la sua durata.</li>
+      <li><b>Contatori dei tentativi di accesso e di «password dimenticata»</b>: circa <b>30 minuti</b>.</li>
+      <li><b>Token di notifica</b>: finché non esci dall'account, disinstalli l'app o elimini il tuo account.</li>
+      <li><b>Acquisti</b>: la registrazione di ogni acquisto (token di acquisto di Google, numero d'ordine, prodotto, data) viene <b>conservata dopo l'eliminazione del tuo account</b>, scollegata da esso, affinché uno stesso acquisto non possa mai essere accreditato due volte (antifrode). Google conserva i propri dati di pagamento secondo la propria politica.</li>
+      <li><b>Rapporti di arresto anomalo e di errore</b>: <b>30 giorni</b> (periodo di conservazione del piano gratuito di Sentry); poi vengono eliminati automaticamente.</li>
+      <li><b>Registri tecnici</b> dei nostri fornitori: pochi giorni.</li>
+    </ul>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">08</span>Security</h2>
     <h2 lang="fr"><span class="num">08</span>Sécurité</h2>
+    <h2 lang="de"><span class="num">08</span>Sicherheit</h2>
+    <h2 lang="es"><span class="num">08</span>Seguridad</h2>
+    <h2 lang="it"><span class="num">08</span>Sicurezza</h2>
     <p lang="en">Exchanges between the app and our servers are <b>encrypted in transit</b> (HTTPS). Passwords are hashed by our authentication provider. Your private data (email, messages, settings) can only be read by you; the chat and reports are only written by the game server. Despite our efforts, no transmission over the Internet is completely infallible; we encourage you to choose a strong, unique password.</p>
     <p lang="fr">Les échanges entre l'application et nos serveurs sont <b>chiffrés en transit</b> (HTTPS). Les mots de passe sont hachés par notre prestataire d'authentification. Vos données privées (e-mail, messages, réglages) ne sont lisibles que par vous ; le chat et les signalements ne sont écrits que par le serveur du jeu. Malgré nos efforts, aucune transmission sur Internet n'est totalement infaillible ; nous vous invitons à choisir un mot de passe solide et unique.</p>
+    <p lang="de">Der Datenaustausch zwischen der App und unseren Servern ist <b>bei der Übertragung verschlüsselt</b> (HTTPS). Die Passwörter werden von unserem Authentifizierungsdienstleister gehasht. Ihre privaten Daten (E-Mail-Adresse, Nachrichten, Einstellungen) sind nur für Sie lesbar; der Chat und die Meldungen werden ausschließlich vom Spielserver geschrieben. Trotz unserer Bemühungen ist keine Übertragung über das Internet völlig fehlerfrei; wir bitten Sie, ein starkes und einmaliges Passwort zu wählen.</p>
+    <p lang="es">Los intercambios entre la aplicación y nuestros servidores están <b>cifrados en tránsito</b> (HTTPS). Las contraseñas se almacenan con hash por nuestro proveedor de autenticación. Tus datos privados (correo electrónico, mensajes, ajustes) solo pueden ser leídos por ti; el chat y las denuncias solo los escribe el servidor del juego. A pesar de nuestros esfuerzos, ninguna transmisión por Internet es totalmente infalible; te invitamos a elegir una contraseña robusta y única.</p>
+    <p lang="it">Gli scambi tra l'app e i nostri server sono <b>cifrati in transito</b> (HTTPS). Le password sono conservate sotto forma di hash dal nostro fornitore di autenticazione. I tuoi dati privati (e-mail, messaggi, impostazioni) possono essere letti solo da te; la chat e le segnalazioni vengono scritte solo dal server di gioco. Nonostante i nostri sforzi, nessuna trasmissione via Internet è del tutto infallibile; ti invitiamo a scegliere una password robusta e unica.</p>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">09</span>Your rights</h2>
     <h2 lang="fr"><span class="num">09</span>Vos droits</h2>
+    <h2 lang="de"><span class="num">09</span>Ihre Rechte</h2>
+    <h2 lang="es"><span class="num">09</span>Tus derechos</h2>
+    <h2 lang="it"><span class="num">09</span>I tuoi diritti</h2>
     <p lang="en">Under the GDPR, you have the following rights over your data:</p>
     <p lang="fr">Conformément au RGPD, vous disposez des droits suivants sur vos données :</p>
+    <p lang="de">Gemäß der DSGVO stehen Ihnen in Bezug auf Ihre Daten die folgenden Rechte zu:</p>
+    <p lang="es">De conformidad con el RGPD, tienes los siguientes derechos sobre tus datos:</p>
+    <p lang="it">In conformità al GDPR, hai i seguenti diritti sui tuoi dati:</p>
     <ul lang="en">
       <li><b>Access</b> — obtain a copy of the data we hold about you.</li>
       <li><b>Rectification</b> — correct inaccurate information (your username can be changed in the game).</li>
@@ -325,24 +604,63 @@
       <li><b>Limitation</b>, <b>portabilité</b> et <b>opposition</b> au traitement, dans les conditions prévues par la loi.</li>
       <li><b>Retirer votre consentement</b> aux notifications à tout moment.</li>
     </ul>
+    <ul lang="de">
+      <li><b>Auskunft</b> – eine Kopie der Daten zu erhalten, die wir über Sie gespeichert haben.</li>
+      <li><b>Berichtigung</b> – unrichtige Angaben zu korrigieren (Ihren Benutzernamen ändern Sie im Spiel).</li>
+      <li><b>Löschung</b> – Ihr Konto selbst im Spiel oder über das Web zu löschen: <a href="delete-account.html?lang=de">Seite zur Kontolöschung</a>.</li>
+      <li><b>Einschränkung</b>, <b>Datenübertragbarkeit</b> und <b>Widerspruch</b> gegen die Verarbeitung, unter den gesetzlich vorgesehenen Voraussetzungen.</li>
+      <li><b>Widerruf Ihrer Einwilligung</b> zu den Benachrichtigungen jederzeit.</li>
+    </ul>
+    <ul lang="es">
+      <li><b>Acceso</b> — obtener una copia de los datos que conservamos sobre ti.</li>
+      <li><b>Rectificación</b> — corregir información inexacta (tu nombre de usuario se cambia en el juego).</li>
+      <li><b>Supresión</b> — eliminar tú mismo tu cuenta en el juego o desde la web: <a href="delete-account.html?lang=es">página de eliminación de la cuenta</a>.</li>
+      <li><b>Limitación</b>, <b>portabilidad</b> y <b>oposición</b> al tratamiento, en las condiciones previstas por la ley.</li>
+      <li><b>Retirar tu consentimiento</b> para las notificaciones en cualquier momento.</li>
+    </ul>
+    <ul lang="it">
+      <li><b>Accesso</b> — ottenere una copia dei dati che conserviamo su di te.</li>
+      <li><b>Rettifica</b> — correggere informazioni inesatte (il tuo nome utente si cambia nel gioco).</li>
+      <li><b>Cancellazione</b> — eliminare tu stesso il tuo account nel gioco o dal web: <a href="delete-account.html?lang=it">pagina di eliminazione dell'account</a>.</li>
+      <li><b>Limitazione</b>, <b>portabilità</b> e <b>opposizione</b> al trattamento, alle condizioni previste dalla legge.</li>
+      <li><b>Ritirare il tuo consenso</b> alle notifiche in qualsiasi momento.</li>
+    </ul>
     <p lang="en">To exercise these rights, write to the address in section&nbsp;01; we answer within one month. You may also lodge a complaint with the Belgian supervisory authority:</p>
     <p lang="fr">Pour exercer ces droits, écrivez à l'adresse de la section&nbsp;01 ; nous répondons dans un délai d'un mois. Vous pouvez également introduire une réclamation auprès de l'autorité de contrôle belge :</p>
+    <p lang="de">Um diese Rechte auszuüben, schreiben Sie an die Adresse in Abschnitt&nbsp;01; wir antworten innerhalb eines Monats. Sie können außerdem eine Beschwerde bei der belgischen Aufsichtsbehörde einreichen:</p>
+    <p lang="es">Para ejercer estos derechos, escribe a la dirección de la sección&nbsp;01; respondemos en el plazo de un mes. También puedes presentar una reclamación ante la autoridad de control belga:</p>
+    <p lang="it">Per esercitare questi diritti, scrivi all'indirizzo della sezione&nbsp;01; rispondiamo entro un mese. Puoi anche presentare un reclamo all'autorità di controllo belga:</p>
     <div class="contact">
       <div lang="en"><b>Data Protection Authority (APD/GBA)</b></div>
       <div lang="fr"><b>Autorité de protection des données (APD/GBA)</b></div>
+      <div lang="de"><b>Datenschutzbehörde (APD/GBA)</b></div>
+      <div lang="es"><b>Autoridad de Protección de Datos (APD/GBA)</b></div>
+      <div lang="it"><b>Autorità per la protezione dei dati (APD/GBA)</b></div>
       <div>Rue de la Presse 35, 1000 Bruxelles</div>
       <a href="https://www.autoriteprotectiondonnees.be" lang="fr">www.autoriteprotectiondonnees.be</a>
+      <a href="https://www.dataprotectionauthority.be" lang="de">www.dataprotectionauthority.be</a>
+      <a href="https://www.dataprotectionauthority.be" lang="es">www.dataprotectionauthority.be</a>
+      <a href="https://www.dataprotectionauthority.be" lang="it">www.dataprotectionauthority.be</a>
       <a href="https://www.dataprotectionauthority.be" lang="en">www.dataprotectionauthority.be</a>
     </div>
     <p lang="en" style="margin-top:12px">If you live in another EU country, you can also contact the authority of your country.</p>
     <p lang="fr" style="margin-top:12px">Si vous résidez dans un autre pays de l'Union européenne, vous pouvez aussi vous adresser à l'autorité de votre pays.</p>
+    <p lang="de" style="margin-top:12px">Wenn Sie in einem anderen Land der Europäischen Union wohnen, können Sie sich auch an die Behörde Ihres Landes wenden.</p>
+    <p lang="es" style="margin-top:12px">Si resides en otro país de la Unión Europea, también puedes dirigirte a la autoridad de tu país.</p>
+    <p lang="it" style="margin-top:12px">Se risiedi in un altro paese dell'Unione europea, puoi rivolgerti anche all'autorità del tuo paese.</p>
   </section>
 
   <section>
     <h2 lang="en"><span class="num">10</span>Children</h2>
     <h2 lang="fr"><span class="num">10</span>Enfants</h2>
+    <h2 lang="de"><span class="num">10</span>Kinder</h2>
+    <h2 lang="es"><span class="num">10</span>Menores</h2>
+    <h2 lang="it"><span class="num">10</span>Minori</h2>
     <p lang="en">FORTROX is not intended for children under 13 and we do not knowingly collect their data. If you believe a child has provided us with information, contact us and we will delete it.</p>
     <p lang="fr">FORTROX n'est pas destiné aux enfants de moins de 13&nbsp;ans et nous ne collectons pas sciemment leurs données. Si vous pensez qu'un enfant nous a fourni des informations, contactez-nous et nous les supprimerons.</p>
+    <p lang="de">FORTROX richtet sich nicht an Kinder unter 13&nbsp;Jahren, und wir erheben wissentlich keine Daten von ihnen. Wenn Sie glauben, dass uns ein Kind Informationen übermittelt hat, kontaktieren Sie uns, und wir werden sie löschen.</p>
+    <p lang="es">FORTROX no está dirigido a menores de 13&nbsp;años y no recopilamos sus datos de forma consciente. Si crees que un menor nos ha facilitado información, ponte en contacto con nosotros y la eliminaremos.</p>
+    <p lang="it">FORTROX non è rivolto ai minori di 13&nbsp;anni e non raccogliamo consapevolmente i loro dati. Se ritieni che un minore ci abbia fornito delle informazioni, contattaci e le elimineremo.</p>
   </section>
 
   <hr class="rule">
@@ -350,13 +668,22 @@
   <section>
     <h2 lang="en"><span class="num">11</span>Changes</h2>
     <h2 lang="fr"><span class="num">11</span>Modifications</h2>
+    <h2 lang="de"><span class="num">11</span>Änderungen</h2>
+    <h2 lang="es"><span class="num">11</span>Modificaciones</h2>
+    <h2 lang="it"><span class="num">11</span>Modifiche</h2>
     <p lang="en">We may update this policy to reflect changes to the game or to regulations. The last-updated date appears at the top of this page; for significant changes, we will notify you in the game.</p>
     <p lang="fr">Nous pouvons mettre à jour cette politique pour refléter des évolutions du jeu ou de la réglementation. La date de dernière mise à jour figure en haut de cette page ; en cas de changement important, nous vous en informerons dans le jeu.</p>
+    <p lang="de">Wir können diese Erklärung aktualisieren, um Änderungen des Spiels oder der Rechtslage Rechnung zu tragen. Das Datum der letzten Aktualisierung steht oben auf dieser Seite; bei einer wesentlichen Änderung informieren wir Sie im Spiel darüber.</p>
+    <p lang="es">Podemos actualizar esta política para reflejar cambios en el juego o en la normativa. La fecha de la última actualización figura en la parte superior de esta página; en caso de cambio importante, te informaremos dentro del juego.</p>
+    <p lang="it">Possiamo aggiornare questa informativa per tener conto di cambiamenti nel gioco o nella normativa. La data dell'ultimo aggiornamento compare in cima a questa pagina; in caso di modifica importante ti informeremo all'interno del gioco.</p>
   </section>
 
   <footer>
     <span lang="en">FORTROX — Privacy Policy &middot; Last updated 10 December 2026 &middot; Contact: contact@fortrox.be</span>
     <span lang="fr">FORTROX — Politique de confidentialité &middot; Dernière mise à jour le 10 décembre 2026 &middot; Contact : contact@fortrox.be</span>
+    <span lang="de">FORTROX – Datenschutzerklärung &middot; Zuletzt aktualisiert am 10. Dezember 2026 &middot; Kontakt: contact@fortrox.be</span>
+    <span lang="es">FORTROX — Política de privacidad &middot; Última actualización: 10 de diciembre de 2026 &middot; Contacto: contact@fortrox.be</span>
+    <span lang="it">FORTROX — Informativa sulla privacy &middot; Ultimo aggiornamento: 10 dicembre 2026 &middot; Contatto: contact@fortrox.be</span>
   </footer>
 
 </main>
@@ -367,10 +694,13 @@
     document.documentElement.lang = l;
     document.getElementById('btn-en').classList.toggle('active', l === 'en');
     document.getElementById('btn-fr').classList.toggle('active', l === 'fr');
+    document.getElementById('btn-de').classList.toggle('active', l === 'de');
+    document.getElementById('btn-es').classList.toggle('active', l === 'es');
+    document.getElementById('btn-it').classList.toggle('active', l === 'it');
   }
-  // ?lang=fr|en (liens du jeu et du site), sinon la langue du téléphone ; tout le reste -> anglais.
-  var _q = (location.search.match(/[?&]lang=(fr|en)\b/) || [])[1];
-  setLang(_q || ((navigator.language || 'en').slice(0, 2) === 'fr' ? 'fr' : 'en'));
+  // ?lang=fr|en|de|es|it (liens du jeu et du site), sinon la langue du téléphone (fr, de, es, it) ; tout le reste -> anglais.
+  var _q = (location.search.match(/[?&]lang=(fr|en|de|es|it)\b/) || [])[1];
+  setLang(_q || (function (c) { return c === 'fr' || c === 'de' || c === 'es' || c === 'it' ? c : 'en'; })((navigator.language || 'en').slice(0, 2)));
 </script>
 </body>
 </html>
